@@ -134,6 +134,9 @@ function crumbs(items){
     i < items.length-1 ? `<a href="${url}">${esc(name)}</a><span aria-hidden="true">›</span>` : `<span aria-current="page">${esc(name)}</span>`).join('')}</nav>`;
   return {list, nav};
 }
+// 애드센스 자동 광고 (2026-11-29 승인). 광고가 어울리지 않는 페이지(문의 · 개인정보 · 소개 · 내 기록 · 404)에는 넣지 않아요.
+const AD_TAG = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1704342756411700" crossorigin="anonymous"></script>`;
+const NO_ADS = new Set(['/contact/', '/privacy/', '/about/', '/tasting/my/']);
 function page({url, title, desc, image, section, body, jsonld}){
   return `<!DOCTYPE html>
 <html lang="ko">
@@ -141,7 +144,7 @@ function page({url, title, desc, image, section, body, jsonld}){
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${GA_TAG}
-<title>${esc(title)}</title>
+${url && !NO_ADS.has(url) ? AD_TAG + '\n' : ''}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${url ? `<link rel="canonical" href="${SITE}${url}">` : '<meta name="robots" content="noindex">'}
 <meta property="og:type" content="article">
