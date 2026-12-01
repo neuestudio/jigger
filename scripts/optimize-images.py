@@ -14,6 +14,7 @@ from pathlib import Path
 from PIL import Image
 
 MAX_SIDE = 1000
+COVER_SIDE = 1600  # 매거진 대표 사진(이름이 -cover 로 끝나는 것)은 화면 전체 너비라 더 크게
 QUALITY = 80
 SM_SIDE = 640
 SM_DIR = 'sm'
@@ -29,13 +30,14 @@ for src in sorted(root.rglob('*')):
     if not src.is_file() or ext not in SRC_EXT | {'.webp'}:
         continue
     dst = src.with_name(src.stem.lower() + '.webp')
+    side = COVER_SIDE if dst.stem.endswith('-cover') else MAX_SIDE
     with Image.open(src) as im:
-        if ext == '.webp' and src == dst and max(im.size) <= MAX_SIDE:
+        if ext == '.webp' and src == dst and max(im.size) <= side:
             continue
         im.load()
         if im.mode not in ('RGB', 'RGBA'):
             im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')
-        im.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
+        im.thumbnail((side, side), Image.LANCZOS)
         im.save(dst, 'WEBP', quality=QUALITY, method=6)
     if src != dst:
         src.unlink()

@@ -484,5 +484,5 @@ button.cta:disabled{opacity:.5;cursor:default}
 .buy:hover{text-decoration:underline;text-underline-offset:3px}
 .buys{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0}
 
-.pk .pimg{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:1/1;margin:-14px -16px 10px;object-fit:cover;border-radius:3px 3px 0 0;background:var(--surface2)}
+.pk .pimg{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:4/3;margin:-14px -16px 10px;object-fit:cover;border-radius:3px 3px 0 0;background:var(--surface2)}
 .pk details{scroll-margin-top:16px}
