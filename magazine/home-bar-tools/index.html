@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* 운영자 기기 제외: 이 브라우저에서 jiggerbar.com/?notrack 을 한 번 열면 앞으로 구글 애널리틱스에 집계되지 않아요 (?track 으로 되돌려요) */
+  (function(){
+    var k = 'jigger.notrack', q = location.search, msg = '';
+    try {
+      if (/[?&]notrack(=|&|$)/.test(q)) { localStorage.setItem(k, '1'); msg = '이 브라우저는 이제 방문 통계에서 빠져요. 되돌리려면 jiggerbar.com/?track'; }
+      else if (/[?&]track(=|&|$)/.test(q)) { localStorage.removeItem(k); msg = '이 브라우저도 다시 방문 통계에 포함돼요.'; }
+      if (localStorage.getItem(k)) window['ga-disable-G-3HJ7R1DJXB'] = true;
+    } catch (e) {}
+    if (!msg) return;
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {}
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = document.createElement('div');
+      d.setAttribute('role', 'status');
+      d.textContent = msg;
+      d.style.cssText = 'position:fixed;left:16px;right:16px;bottom:24px;margin:0 auto;z-index:9999;max-width:460px;padding:12px 18px;background:#221D16;color:#F1E6D4;font:500 14px/1.5 sans-serif;border:1px solid #DFA35D';
+      document.body.appendChild(d);
+      setTimeout(function(){ d.remove(); }, 6000);
+    });
+  })();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3HJ7R1DJXB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-3HJ7R1DJXB');
+</script>
+<meta name="google-adsense-account" content="ca-pub-1704342756411700">
+<title>홈파티 잔과 칵테일 도구 · 이것만 있으면 돼요 | 지거바</title>
+<meta name="description" content="지거, 셰이커, 바 스푼 세 가지와 잔 세 종류면 집에서 웬만한 칵테일을 다 만들어요. 없을 때 쓰는 대체 도구와 얼음 준비까지.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지거바">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="홈파티 잔과 칵테일 도구 · 이것만 있으면 돼요 | 지거바">
+<meta property="og:description" content="지거, 셰이커, 바 스푼 세 가지와 잔 세 종류면 집에서 웬만한 칵테일을 다 만들어요. 없을 때 쓰는 대체 도구와 얼음 준비까지.">
+<meta property="og:image" content="https://jiggerbar.com/images/cocktails/martini.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9E2D3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17110C" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" id="fontKo">
+<script>(function(l){ function on(){ l.media='all'; } if(l.sheet) on(); else l.addEventListener('load', on); })(document.getElementById('fontKo'));</script>
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="/page.css">
+<link rel="alternate" type="application/rss+xml" title="지거바" href="https://jiggerbar.com/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"홈파티 잔과 도구, 처음엔 이것만 있으면 돼요","description":"지거, 셰이커, 바 스푼 세 가지와 잔 세 종류면 집에서 웬만한 칵테일을 다 만들어요. 없을 때 쓰는 대체 도구와 얼음 준비까지.","image":["https://jiggerbar.com/images/cocktails/martini.webp"],"datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Organization","name":"지거바","url":"https://jiggerbar.com/"},"publisher":{"@type":"Organization","name":"지거바","url":"https://jiggerbar.com/","logo":{"@type":"ImageObject","url":"https://jiggerbar.com/apple-touch-icon.png"}},"mainEntityOfPage":"https://jiggerbar.com/magazine/home-bar-tools/","keywords":"칵테일 도구, 홈바 도구, 칵테일 잔 종류, 지거 사용법, 홈파티 준비물","inLanguage":"ko"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"지거바","item":"https://jiggerbar.com/"},{"@type":"ListItem","position":2,"name":"매거진","item":"https://jiggerbar.com/magazine/"},{"@type":"ListItem","position":3,"name":"홈파티 잔과 도구, 처음엔 이것만 있으면 돼요","item":"https://jiggerbar.com/magazine/home-bar-tools/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="vh">지거바 </span>Jigger</a>
+    <nav class="tabs" aria-label="주요 메뉴"><a href="/cocktails/">칵테일 레시피</a><a href="/spirits/">주류 상식</a><a href="/food/">안주 레시피</a><a href="/party/">홈파티 아이디어</a><a href="/magazine/" aria-current="true">매거진</a><a href="/quiz/">조주기능사 필기</a><a href="/tasting/">테이스팅 노트</a></nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">지거바</a><span aria-hidden="true">›</span><a href="/magazine/">매거진</a><span aria-hidden="true">›</span><span aria-current="page">홈파티 잔과 도구, 처음엔 이것만 있으면 돼요</span></nav>
+    <article class="mag">
+      <header class="hero">
+        <span class="eyebrow">Magazine · Home Bar Basics</span>
+        <h1>홈파티 잔과 도구, 처음엔 이것만 있으면 돼요</h1>
+        <p class="lead">칵테일을 만들려면 도구가 많이 필요할 것 같지만, 처음에는 세 가지면 충분해요. 잔도 세 종류만 있으면 대부분의 칵테일을 담을 수 있어요. 홈파티 전에 무엇을 사고 무엇은 집에 있는 걸로 대신할지 정리했어요.</p>
+        <p class="mdraft">예약 글 · 2026.12.15 공개 예정. 검색에 노출되지 않는 미리보기예요.</p>
+        <p class="mby">글 지거바 · <time datetime="2026-12-15">2026.12.15</time></p>
+        <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      </header>
+      <figure class="mcover"><img src="/images/cocktails/martini.webp" alt="홈파티 잔과 도구, 처음엔 이것만 있으면 돼요" width="1000" height="1000" fetchpriority="high"></figure>
+      <section class="sec prose">
+        <div class="sec-h"><h2>꼭 필요한 도구 3가지</h2></div>
+        <table class="ptable"><thead><tr><th>도구</th><th>하는 일</th><th>고르는 법</th></tr></thead><tbody>
+          <tr><th scope="row">지거</th><td>술과 재료를 정확히 계량해요</td><td>한쪽 30ml, 다른 쪽 45ml(또는 15ml)짜리. 안쪽에 눈금이 있으면 더 편해요</td></tr>
+          <tr><th scope="row">셰이커</th><td>재료를 얼음과 흔들어 차갑게 섞어요</td><td>처음엔 뚜껑에 거름망이 달린 3단 셰이커(코블러)가 쉬워요</td></tr>
+          <tr><th scope="row">바 스푼 · 믹싱 글라스</th><td>흔들지 않고 저어서 섞어요</td><td>마티니, 맨해튼처럼 맑은 칵테일에 필요해요. 처음엔 바 스푼만 있어도 돼요</td></tr>
+        </tbody></table>
+        <p class="buys"><a class="buy" href="https://link.coupang.com/a/hth22mLbi0" target="_blank" rel="sponsored noopener">쿠팡에서 지거 보기 →</a><a class="buy" href="https://link.coupang.com/a/hth41HoCTQ" target="_blank" rel="sponsored noopener">쿠팡에서 칵테일 셰이커 보기 →</a><a class="buy" href="https://link.coupang.com/a/hth7VULBoy" target="_blank" rel="sponsored noopener">쿠팡에서 믹싱 글라스 보기 →</a></p>
+        <p>지거바의 모든 레시피는 ml로 적혀 있어서 지거 하나만 있으면 그대로 따라 할 수 있어요. 레시피 페이지에서 잔 수를 바꾸면 계량도 자동으로 바뀌어요.</p>
+      </section>
+      <section class="sec prose">
+        <div class="sec-h"><h2>잔은 세 종류면 충분해요</h2></div>
+        <table class="ptable"><thead><tr><th>잔</th><th>담는 칵테일</th><th>대신 쓸 수 있는 잔</th></tr></thead><tbody>
+          <tr><th scope="row">하이볼 잔</th><td><a href="/cocktails/gin-tonic/">진 토닉</a>, <a href="/cocktails/whisky-highball/">위스키 하이볼</a>, 모히토처럼 탄산을 채우는 칵테일</td><td>길쭉한 유리컵</td></tr>
+          <tr><th scope="row">올드 패션드 잔</th><td><a href="/cocktails/old-fashioned/">올드 패션드</a>, 네그로니처럼 얼음 위에 붓는 칵테일</td><td>낮고 두꺼운 유리컵</td></tr>
+          <tr><th scope="row">와인 잔</th><td>와인, 스프리츠, 마티니 계열까지</td><td>쿠페 잔이나 작은 와인 잔</td></tr>
+        </tbody></table>
+        <p>연말에는 여기에 <b>플루트 잔</b>을 더하면 좋아요. <a href="/cocktails/french-75/">프렌치 75</a>, <a href="/cocktails/kir-royal/">키르 로얄</a>, 스파클링 와인을 담으면 기포가 오래가고 건배 사진이 예뻐요. 잔은 손님 수보다 두세 개 넉넉히 준비하세요.</p>
+        
+      </section>
+      <section class="sec prose">
+        <div class="sec-h"><h2>도구가 없을 때 대신 쓰는 것</h2></div>
+        <ul class="plist">
+          <li><b>지거 대신</b>: 소주잔은 보통 50ml 안팎, 밥숟가락은 약 15ml예요. 계량컵의 눈금을 써도 돼요.</li>
+          <li><b>셰이커 대신</b>: 뚜껑이 꽉 닫히는 텀블러나 잼 병에 얼음과 재료를 넣고 10초 세게 흔든 뒤, 뚜껑을 살짝 열어 얼음을 막고 따라요.</li>
+          <li><b>바 스푼 대신</b>: 손잡이가 긴 숟가락이나 젓가락으로 저어요.</li>
+          <li><b>스트레이너 대신</b>: 찻잎 거름망이나 고운 체를 잔 위에 대고 따라요.</li>
+        </ul>
+      </section>
+      <section class="sec prose">
+        <div class="sec-h"><h2>얼음이 맛의 절반이에요</h2></div>
+        <p>칵테일은 얼음이 녹으며 맛이 완성돼요. 얼음이 작고 적으면 빨리 녹아 맛이 묽어지니 생각보다 넉넉히 준비하세요. 4명이 2~3시간 즐긴다면 편의점 봉지 얼음 2~3봉이 적당해요.</p>
+        <ul class="plist">
+          <li><b>큰 얼음</b>: 위스키나 올드 패션드에는 천천히 녹는 큰 얼음이 좋아요. 실리콘 얼음 틀로 미리 얼려 두세요.</li>
+          <li><b>맑은 얼음</b>: 한 번 끓여 식힌 물로 얼리면 공기가 덜 들어가 덜 뿌옇고 덜 빨리 녹아요.</li>
+          <li><b>보관</b>: 아이스박스나 얼음 버킷을 쓰면 냉동실을 계속 여닫지 않아도 돼요.</li>
+        </ul>
+      </section>
+      <section class="sec prose">
+        <div class="sec-h"><h2>연말 홈파티 체크리스트</h2></div>
+        <ul class="plist">
+          <li>와인 오프너, 병따개, 샴페인 스토퍼</li>
+          <li>얼음 버킷 또는 아이스박스, 얼음 집게</li>
+          <li>레몬 · 라임 · 오렌지와 작은 칼, 도마</li>
+          <li>칵테일 냅킨, 잔 구분용 이름표나 잔 마커</li>
+          <li>무알콜 음료와 생수 (술 한 잔에 물 한 잔)</li>
+        </ul>
+        <p>파티 인원에 맞춘 장보기와 준비 순서는 <a href="/party/plan/">내 파티 만들기</a>에서 바로 계산할 수 있어요.</p>
+      </section>
+      
+    </article>
+    <section class="more">
+      <div class="sec-h"><h2>함께 보면 좋은 칵테일</h2></div>
+      <div class="cards"><a class="card" href="/cocktails/gin-tonic/"><span class="cthumb" style="--liq:#dcecf0"><img src="/images/cocktails/sm/gin-tonic.webp" alt="진 토닉 칵테일" width="640" height="640" loading="lazy" decoding="async"></span>
+      <span class="cbody"><span class="cname">Gin &amp; Tonic</span><span class="cko">진 토닉</span></span></a><a class="card" href="/cocktails/old-fashioned/"><span class="cthumb" style="--liq:#b8651b"><img src="/images/cocktails/sm/old-fashioned.webp" alt="올드 패션드 칵테일" width="640" height="640" loading="lazy" decoding="async"></span>
+      <span class="cbody"><span class="cname">Old Fashioned</span><span class="cko">올드 패션드</span></span></a><a class="card" href="/cocktails/martini/"><span class="cthumb" style="--liq:#d3e6e3"><img src="/images/cocktails/sm/martini.webp" alt="마티니 칵테일" width="640" height="640" loading="lazy" decoding="async"></span>
+      <span class="cbody"><span class="cname">Dry Martini</span><span class="cko">마티니</span></span></a><a class="card" href="/cocktails/french-75/"><span class="cthumb" style="--liq:#efe2a4"><img src="/images/cocktails/sm/french-75.webp" alt="프렌치 75 칵테일" width="640" height="640" loading="lazy" decoding="async"><span class="cnew">NEW</span></span>
+      <span class="cbody"><span class="cname">French 75</span><span class="cko">프렌치 75</span></span></a></div>
+    </section>
+    <section class="more">
+      <div class="sec-h"><h2>더 많은 안주</h2></div>
+      <div class="cards"><a class="card" href="/food/nuts/"><span class="cthumb" style="--liq:#b98a4a"><img src="/images/food/sm/nuts.webp" alt="허니 로스트 넛츠" width="640" height="640" loading="lazy" decoding="async"><span class="cno">No.006</span></span>
+      <span class="cbody"><span class="cname">Honey Roasted Nuts</span><span class="cko">허니 로스트 넛츠</span></span></a><a class="card" href="/food/olives/"><span class="cthumb" style="--liq:#7a8c4a"><img src="/images/food/sm/olives.webp" alt="마리네이드 올리브" width="640" height="640" loading="lazy" decoding="async"><span class="cno">No.008</span></span>
+      <span class="cbody"><span class="cname">Marinated Olives</span><span class="cko">마리네이드 올리브</span></span></a><a class="card" href="/food/cheese/"><span class="cthumb" style="--liq:#e8c96a"><img src="/images/food/sm/cheese.webp" alt="치즈 플래터" width="640" height="640" loading="lazy" decoding="async"><span class="cno">No.007</span></span>
+      <span class="cbody"><span class="cname">Cheese Platter</span><span class="cko">치즈 플래터</span></span></a><a class="card" href="/food/charcuterie-board/"><span class="cthumb" style="--liq:#b9534a"><svg viewBox="0 0 80 80" role="img" aria-label="샤퀴테리 보드">
+    <circle cx="40" cy="40" r="31" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="40" cy="40" r="23" fill="none" stroke="currentColor" stroke-width="1" opacity=".45"/>
+    <circle cx="40" cy="40" r="14" fill="#b9534a"/>
+  </svg><span class="cno">No.043</span><span class="cnew">NEW</span></span>
+      <span class="cbody"><span class="cname">Charcuterie Board</span><span class="cko">샤퀴테리 보드</span></span></a></div>
+    </section>
+    <section class="more">
+      <div class="sec-h"><h2>다른 매거진 글</h2><a class="prog" href="/magazine/">전체 보기 →</a></div>
+      <ul class="mlist"><li><a class="mrow" href="/magazine/highball-at-home/">
+        <img src="/images/cocktails/sm/whisky-highball.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Highball at Home</span><b>집에서 만드는 하이볼, 비율 하나만 기억하세요</b><span class="mdesc">하이볼 황금비율 1:3~4, 맛있게 만드는 순서, 편의점 탄산 · 과일 조합 5가지와 위스키 고르는 법.</span><time datetime="2026-10-08">2026.10.08</time></span>
+      </a></li><li><a class="mrow" href="/magazine/halloween-party/">
+        <img src="/images/cocktails/sm/bloody-mary.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Halloween at Home</span><b>집에서 즐기는 할로윈 파티, 색으로 고르는 칵테일과 안주</b><span class="mdesc">핏빛 · 검정 · 초록 칵테일 고르는 법, 무알콜 메뉴, 손 덜 가는 할로윈 안주와 일주일 전부터의 준비 순서.</span><time datetime="2026-10-08">2026.10.08</time></span>
+      </a></li><li><a class="mrow" href="/magazine/mocktail-party/">
+        <img src="/images/cocktails/sm/virgin-mojito.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Zero-Proof Party</span><b>술 없이도 파티처럼, 무알콜 칵테일 8가지</b><span class="mdesc">목테일(무알콜 칵테일) 레시피 8가지. 버진 모히토, 셜리 템플 등 집에서 쉽게 만드는 법과 술 같은 맛을 내는 팁.</span><time datetime="2026-10-08">2026.10.08</time></span>
+      </a></li><li><a class="mrow" href="/magazine/beaujolais-nouveau/">
+        <img src="/images/spirits/sm/wine.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Beaujolais Nouveau</span><b>보졸레 누보, 올해 첫 와인을 집에서 맛있게</b><span class="mdesc">2026년 보졸레 누보는 11월 19일 출시. 살짝 차게 마시는 온도, 잔 고르기, 치즈부터 족발까지 어울리는 안주.</span><time datetime="2026-10-20">2026.10.20</time></span>
+      </a></li><li><a class="mrow" href="/magazine/suneung-party/">
+        <img src="/images/cocktails/sm/shirley-temple.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">After the Exam</span><b>수능 끝난 날, 술 없이 신나는 홈파티</b><span class="mdesc">수능 끝난 수험생을 위한 무알콜 칵테일 4가지와 분식 · 튀김 메뉴, 영화 · 게임 홈파티 준비 순서.</span><time datetime="2026-10-27">2026.10.27</time></span>
+      </a></li><li><a class="mrow" href="/magazine/year-end-party/">
+        <img src="/images/cocktails/sm/negroni.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Year-End Party</span><b>집에서 하는 송년회, 술 한 병으로 칵테일 네 가지</b><span class="mdesc">진 한 병으로 만드는 칵테일 4가지, 미리 섞어 두는 피처 칵테일, 든든한 안주와 손님 귀가까지 챙기는 송년회 준비.</span><time datetime="2026-11-10">2026.11.10</time></span>
+      </a></li><li><a class="mrow" href="/magazine/christmas-cocktails/">
+        <img src="/images/cocktails/sm/mulled-wine.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Christmas at Home</span><b>크리스마스 홈파티 칵테일, 분위기별 12가지</b><span class="mdesc">따뜻한 뱅쇼와 핫 토디, 빨강 · 초록 칵테일, 디저트 칵테일, 아이와 함께 마시는 무알콜까지 크리스마스 메뉴 12가지.</span><time datetime="2026-11-17">2026.11.17</time></span>
+      </a></li><li><a class="mrow" href="/magazine/vodka-cocktails/">
+        <img src="/images/cocktails/sm/moscow-mule.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Vodka Cocktails</span><b>보드카 한 병으로 만드는 칵테일 8가지</b><span class="mdesc">모스코 뮬, 코스모폴리탄, 블랙 러시안까지 보드카 칵테일 8가지를 난이도와 도수별로 골랐어요. 편의점 조합도 함께.</span><time datetime="2026-11-23">2026.11.23</time></span>
+      </a></li><li><a class="mrow" href="/magazine/how-to-drink-vodka/">
+        <img src="/images/spirits/sm/vodka.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">How to Drink Vodka</span><b>보드카 맛있게 마시는 법, 온도와 비율이 전부예요</b><span class="mdesc">보드카는 냉동실에 차갑게 두고 마셔요. 스트레이트로 마시는 법, 섞어 마시는 비율, 어울리는 안주와 보관법.</span><time datetime="2026-11-23">2026.11.23</time></span>
+      </a></li><li><a class="mrow" href="/magazine/convenience-store-mocktails/">
+        <img src="/images/cocktails/sm/arnold-palmer.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Zero-Proof from the Store</span><b>편의점 음료로 만드는 무알콜 칵테일 6가지</b><span class="mdesc">사이다, 진저에일, 아이스티처럼 편의점에서 파는 음료만 섞어 만드는 무알콜 칵테일 6가지와 맛있게 섞는 요령.</span><time datetime="2026-11-23">2026.11.23</time></span>
+      </a></li><li><a class="mrow" href="/magazine/charcuterie-board-guide/">
+        <img src="/images/food/sm/cheese.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        <span><span class="eyebrow">Charcuterie Board</span><b>샤퀴테리 보드, 치즈 3 · 고기 3 · 과일 2면 돼요</b><span class="mdesc">치즈 8종과 샤퀴테리 6종의 맛과 고르는 법, 짝꿍 조합, 담는 순서, 예산별 장바구니까지 샤퀴테리 보드 완벽 가이드.</span><time datetime="2026-12-01">2026.12.01</time></span>
+      </a></li></ul>
+    </section>
+  </main>
+  <footer class="foot">
+    <span>지거바 · 평범한 오늘을 작은 파티로 · <a href="https://www.instagram.com/jiggerbarlog/" target="_blank" rel="noopener">Instagram @jiggerbarlog</a></span>
+    <span><a href="/about/">소개</a> · <a href="/contact/">문의하기</a> · <a href="/privacy/">개인정보처리방침</a> · 음주는 성인만, 적당히 즐겨요.</span>
+  </footer>
+</div>
+</body>
+</html>

@@ -9,6 +9,32 @@ window.AFFILIATE = {
     shaker:      {name: '칵테일 셰이커', desc: '셰이크 기법에 필요해요',          url: 'https://link.coupang.com/a/hth41HoCTQ'},
     mixingGlass: {name: '믹싱 글라스',   desc: '스터 기법으로 저을 때 필요해요',  url: 'https://link.coupang.com/a/hth7VULBoy'}
   },
+  /* 매거진 상품 카드의 '쿠팡에서 보기' 버튼. url을 채운 상품만 버튼이 보여요 (scripts/magazine.mjs의 pk()가 써요). */
+  shop: {
+    burrata:     {name: '부라타 치즈',          url: ''},
+    ricotta:     {name: '리코타 치즈',          url: ''},
+    brie:        {name: '브리 치즈',            url: ''},
+    camembert:   {name: '까망베르 치즈',        url: ''},
+    gouda:       {name: '고다 치즈',            url: ''},
+    cheddar:     {name: '숙성 체다 치즈',       url: ''},
+    grana:       {name: '그라나 파다노',        url: ''},
+    gorgonzola:  {name: '고르곤졸라 돌체',      url: ''},
+    prosciutto:  {name: '프로슈토 크루도',      url: ''},
+    jamon:       {name: '하몽 세라노 슬라이스', url: ''},
+    salami:      {name: '밀라노 살라미',        url: ''},
+    chorizo:     {name: '초리소 슬라이스',      url: ''},
+    coppa:       {name: '코파',                 url: ''},
+    pepperoni:   {name: '페퍼로니',             url: ''},
+    crackers:    {name: '치즈용 크래커',        url: ''},
+    figjam:      {name: '무화과잼',             url: ''},
+    nuts:        {name: '무염 믹스넛',          url: ''},
+    olives:      {name: '그린 올리브',          url: ''},
+    board:       {name: '원목 서빙 보드',       url: ''},
+    flute:       {name: '샴페인 플루트 잔',     url: ''},
+    rocks:       {name: '올드 패션드 잔',       url: ''},
+    highball:    {name: '하이볼 잔',            url: ''},
+    stopper:     {name: '샴페인 스토퍼',        url: ''}
+  },
   toolsFor: function (r) {
     var ids = ['jigger'];
     if (r.method.indexOf('셰이크') >= 0) ids.push('shaker');

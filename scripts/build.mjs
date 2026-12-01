@@ -37,6 +37,13 @@ function cut(a, b){
 }
 const code = cut('/* ---------- 유리잔 SVG ---------- */', '/* ---------- 사진')
   + (html.match(/function plateSVG[\s\S]*?\n}\n/) || [''])[0];
+// 예약 공개: data.js의 BUILT를 오늘 날짜(한국 시간)로 맞춰요. from이 오늘 이전인 칵테일 · 안주만 사이트에 나와요.
+{
+  const today = process.env.JIGGER_TODAY || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // JIGGER_TODAY: 미리보기 시험용
+  const src = rd('data.js'), next = src.replace(/const BUILT = '\d{4}-\d{2}-\d{2}';/, `const BUILT = '${today}';`);
+  if (next === src && !src.includes(`const BUILT = '${today}';`)) throw new Error('data.js에서 BUILT 줄을 찾지 못했어요');
+  if (next !== src) wr('data.js', next);
+}
 const dctx = {window:{}};
 vm.runInNewContext(rd('data.js'), dctx);
 const D = vm.runInNewContext(`(function(){ const {GLASS, C} = DATA; ${code}
@@ -54,7 +61,7 @@ const ALIAS = D.ALIAS;
    페이지마다 처음 게시된 날짜를 scripts/published.json에 적어 둬요 (RSS와 최신순 정렬에 써요).
    사이트를 열 때 한꺼번에 올린 레시피(LAUNCH 이전)는 날짜가 같은 것으로 보고 원래 순서를 유지해요.
    그 뒤에 추가한 레시피는 added에 날짜가 들어가서 목록 맨 앞에 와요. 안주는 번호가 큰 것이 최신이에요. */
-const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const TODAY = process.env.JIGGER_TODAY || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const PUB_FILE = 'scripts/published.json';
 const published = fs.existsSync(path.join(ROOT, PUB_FILE)) ? JSON.parse(rd(PUB_FILE)) : {};
 const firstAdded = f => { try { return execFileSync('git', ['log', '--diff-filter=A', '--format=%aI', '--', f], {cwd: ROOT, encoding:'utf8'}).trim().split('\n').pop(); } catch (e) { return ''; } };
@@ -923,6 +930,8 @@ wr('tasting/admin/index.html', page({url:null, title:'테이스팅 노트 관리
 /* ---------- 홈파티 아이디어 ----------
    파티 종류(data.js의 PARTIES)마다 어울리는 술 · 칵테일, 안주, 필요한 것 체크리스트, 준비 순서를 보여줘요 */
 const R_BY = Object.fromEntries(D.RECIPES.map(r=>[r.id, r])), F_BY = Object.fromEntries(D.FOOD.map(f=>[f.id, f])), S_BY = Object.fromEntries(D.SPIRITS.map(x=>[x.id, x]));
+// 예약된 칵테일 · 안주까지 포함 (예약 매거진 글 미리보기에서만 써요. 공개 글이 아직 예약 중인 레시피를 가리키면 빌드가 멈춰요)
+const R_ALL = Object.fromEntries(D.RECIPES_ALL.map(r=>[r.id, r])), F_ALL = Object.fromEntries(D.FOOD_ALL.map(f=>[f.id, f]));
 for (const pt of D.PARTIES) for (const [k, by] of [['drinks', R_BY], ['foods', F_BY], ['spirits', S_BY]])
   for (const id of pt[k]) if (!by[id]) throw new Error(`홈파티 ${pt.id}: ${k}에 없는 id "${id}"`);
 function partyCard(pt){
@@ -1043,7 +1052,7 @@ const magImg = ([dir, id], sm) => {
 };
 // 예약 발행: date가 오늘(한국 시간)보다 뒤인 글은 검색에 안 잡히는 미리보기(noindex)로만 만들고,
 // 목록 · 사이트맵 · RSS · 다른 글의 링크에서는 빼요. 날짜가 지난 뒤 처음 빌드할 때 공개돼요.
-const MAG_ALL = magazine({R:R_BY, F:F_BY, S:S_BY, P:Object.fromEntries(D.PARTIES.map(x=>[x.id, x])), esc, img:magImg});
+const MAG_ALL = magazine({R:R_ALL, F:F_ALL, AFF, has:(dir, id)=>fs.existsSync(path.join(ROOT, 'images', dir, id + '.webp')), S:S_BY, P:Object.fromEntries(D.PARTIES.map(x=>[x.id, x])), esc, img:magImg});
 const MAG = MAG_ALL.filter(a=>a.date <= TODAY), MAG_DRAFT = MAG_ALL.filter(a=>a.date > TODAY);
 const MAG_LIVE = new Set(MAG.map(a=>a.id));
 const magUnlink = h => h.replace(/<a href="\/magazine\/([^/"]+)\/">([^<]*)<\/a>/g, (all, id, t)=>MAG_LIVE.has(id) ? all : t);
@@ -1086,6 +1095,7 @@ function magazinePage(a, draft = false){
         <p class="lead">${esc(a.lead)}</p>
         ${draft ? `<p class="mdraft">예약 글 · ${magDate(a.date)} 공개 예정. 검색에 노출되지 않는 미리보기예요.</p>` : ''}
         <p class="mby">글 지거바 · <time datetime="${a.date}">${magDate(a.date)}</time>${a.updated !== a.date ? ` · 수정 <time datetime="${a.updated}">${magDate(a.updated)}</time>` : ''}</p>
+        ${a.sections.some(([, h])=>h.includes('class="buy"')) ? `<p class="disc">${esc(AFF.disclosure)}</p>` : ''}
       </header>
       <figure class="mcover"><img src="${magImg(a.cover)}" alt="${esc(a.h1)}" width="1000" height="1000" fetchpriority="high"></figure>
       ${a.sections.map(([h, html])=>`<section class="sec prose">
@@ -1095,11 +1105,11 @@ function magazinePage(a, draft = false){
     </article>
     ${a.cocktails.length ? `<section class="more">
       <div class="sec-h"><h2>함께 보면 좋은 칵테일</h2></div>
-      <div class="cards">${a.cocktails.map(id=>card('cocktails', R_BY[id], `${R_BY[id].ko} 칵테일`)).join('')}</div>
+      <div class="cards">${a.cocktails.map(id=>card('cocktails', (draft ? R_ALL : R_BY)[id], `${R_ALL[id].ko} 칵테일`)).join('')}</div>
     </section>` : ''}
     <section class="more">
       <div class="sec-h"><h2>더 많은 안주</h2></div>
-      <div class="cards">${a.foods.map(id=>card('food', F_BY[id], F_BY[id].ko)).join('')}</div>
+      <div class="cards">${a.foods.map(id=>card('food', (draft ? F_ALL : F_BY)[id], F_ALL[id].ko)).join('')}</div>
     </section>
     ${others.length ? `<section class="more">
       <div class="sec-h"><h2>다른 매거진 글</h2><a class="prog" href="/magazine/">전체 보기 →</a></div>
@@ -1112,8 +1122,12 @@ function magazinePage(a, draft = false){
   return {url, html:page({url:draft ? null : url, title:a.title, desc:a.desc, image, section:'magazine', body, jsonld:[article, c.list]})};
 }
 for (const a of MAG_ALL) {
-  for (const id of a.cocktails) if (!R_BY[id]) throw new Error(`매거진 ${a.id}: 없는 칵테일 "${id}"`);
-  for (const id of a.foods) if (!F_BY[id]) throw new Error(`매거진 ${a.id}: 없는 안주 "${id}"`);
+  // 공개된 글은 공개된 레시피만 가리켜야 해요 (예약 글은 예약된 레시피까지 괜찮아요)
+  const [RB, FB] = a.date <= TODAY ? [R_BY, F_BY] : [R_ALL, F_ALL];
+  for (const id of a.cocktails) if (!RB[id]) throw new Error(`매거진 ${a.id}: 없거나 아직 예약 중인 칵테일 "${id}"`);
+  for (const id of a.foods) if (!FB[id]) throw new Error(`매거진 ${a.id}: 없거나 아직 예약 중인 안주 "${id}"`);
+  if (a.date <= TODAY) for (const [, html] of a.sections) for (const [, dir, id] of html.matchAll(/href="\/(cocktails|food)\/([a-z0-9-]+)\/"/g))
+    if (!(dir === 'cocktails' ? R_BY : F_BY)[id]) throw new Error(`매거진 ${a.id}: 본문 링크가 아직 예약 중인 레시피를 가리켜요 (${dir}/${id})`);
 }
 
 const pages = [
