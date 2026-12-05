@@ -429,6 +429,7 @@ button.cta:disabled{opacity:.5;cursor:default}
 .mmemo p{margin:8px 0 0;font-size:16px;line-height:1.8;word-break:keep-all}
 
 .mgrid{display:grid;gap:12px;margin:22px 0 4px}
+.mgrid.n1{grid-template-columns:minmax(0,1fr);max-width:540px}
 .mgrid.n2{grid-template-columns:repeat(2,1fr)}
 .mgrid.n3{grid-template-columns:repeat(3,1fr)}
 .mgrid.n4{grid-template-columns:repeat(4,1fr)}
