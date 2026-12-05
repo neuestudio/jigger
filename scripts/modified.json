@@ -1,271 +1,287 @@
 {
  "/about/": {
-  "h": "d32c0521e17d003f",
-  "d": "2026-12-03"
+  "h": "812a50d5d66e10c5",
+  "d": "2026-12-05"
  },
  "/cocktails/": {
-  "h": "1ee7de82b8e37439",
-  "d": "2026-12-03"
+  "h": "68f2c146ae75b01c",
+  "d": "2026-12-05"
  },
  "/cocktails/aperol-spritz/": {
-  "h": "0455dc3efda43caf",
-  "d": "2026-12-03"
+  "h": "6524a5e9b652d614",
+  "d": "2026-12-05"
  },
  "/cocktails/apple-martini/": {
-  "h": "a6c6d98c0c6a5ddc",
-  "d": "2026-12-03"
+  "h": "0623cf6f3b567d23",
+  "d": "2026-12-05"
  },
  "/cocktails/apricot/": {
-  "h": "7017cb63a950e672",
-  "d": "2026-12-03"
+  "h": "46da19c68cb3c40d",
+  "d": "2026-12-05"
  },
  "/cocktails/arnold-palmer/": {
-  "h": "06abad9b16fd89b2",
-  "d": "2026-12-03"
+  "h": "e7b6f495642163c2",
+  "d": "2026-12-05"
  },
  "/cocktails/b-52/": {
-  "h": "03b9b4f3c8b1ab47",
-  "d": "2026-12-03"
+  "h": "732f34cea8813a8d",
+  "d": "2026-12-05"
  },
  "/cocktails/bacardi/": {
-  "h": "896c8336a046988c",
-  "d": "2026-12-03"
+  "h": "42af502db5304b16",
+  "d": "2026-12-05"
  },
  "/cocktails/black-russian/": {
-  "h": "2c18b51390a56b50",
-  "d": "2026-12-03"
+  "h": "9875c9adcf299860",
+  "d": "2026-12-05"
  },
  "/cocktails/bloody-mary/": {
-  "h": "428a5e09e6ad9e94",
-  "d": "2026-12-03"
+  "h": "e5b9ebaa215788bb",
+  "d": "2026-12-05"
  },
  "/cocktails/blue-hawaiian/": {
-  "h": "803785cfa18259ef",
-  "d": "2026-12-03"
+  "h": "edfeced6269f43e6",
+  "d": "2026-12-05"
  },
  "/cocktails/boulevardier/": {
-  "h": "9b37334eaa2b07aa",
-  "d": "2026-12-03"
+  "h": "d1ff41894dfdd8da",
+  "d": "2026-12-05"
  },
  "/cocktails/brandy-alexander/": {
-  "h": "2350d07db60e493e",
-  "d": "2026-12-03"
+  "h": "2d180e2fa81ea24a",
+  "d": "2026-12-05"
  },
  "/cocktails/cinderella/": {
-  "h": "24c36116756b1bee",
-  "d": "2026-12-03"
+  "h": "4f8b749449b376a2",
+  "d": "2026-12-05"
  },
  "/cocktails/cosmopolitan/": {
-  "h": "32a0494d38cbba3a",
-  "d": "2026-12-03"
+  "h": "ca8333619dbece18",
+  "d": "2026-12-05"
  },
  "/cocktails/cranberry-sparkler/": {
-  "h": "c6e358620a0ee939",
-  "d": "2026-12-03"
+  "h": "13137f3ce65c13ff",
+  "d": "2026-12-05"
  },
  "/cocktails/cuba-libre/": {
-  "h": "77039e19c46a8f65",
-  "d": "2026-12-03"
+  "h": "1e0983efbdc56e6c",
+  "d": "2026-12-05"
  },
  "/cocktails/daiquiri/": {
-  "h": "40c537e7cf6f090b",
-  "d": "2026-12-03"
+  "h": "a1afe84a48401d39",
+  "d": "2026-12-05"
  },
  "/cocktails/dark-n-stormy/": {
-  "h": "9d533aa24e1d5bfb",
-  "d": "2026-12-03"
+  "h": "30e32cd6a38e970d",
+  "d": "2026-12-05"
+ },
+ "/cocktails/eggnog/": {
+  "h": "a9d30f6d391cb361",
+  "d": "2026-12-05"
  },
  "/cocktails/espresso-martini/": {
-  "h": "6796029255bbbf31",
-  "d": "2026-12-03"
+  "h": "4cf3a9c66e2d27b6",
+  "d": "2026-12-05"
  },
  "/cocktails/french-75/": {
-  "h": "49b193bac1c0de71",
-  "d": "2026-12-03"
+  "h": "782e29c043dac805",
+  "d": "2026-12-05"
  },
  "/cocktails/fresh-lemon-squash/": {
-  "h": "42b5822dcc26fb66",
-  "d": "2026-12-03"
+  "h": "6b77a323dae95db2",
+  "d": "2026-12-05"
  },
  "/cocktails/geumsan/": {
-  "h": "1cb9183fd2133c39",
-  "d": "2026-12-03"
+  "h": "128385d083a99b1c",
+  "d": "2026-12-05"
  },
  "/cocktails/gimlet/": {
-  "h": "5adb69662ee95824",
-  "d": "2026-12-03"
+  "h": "7d28a0b999a38579",
+  "d": "2026-12-05"
  },
  "/cocktails/gin-fizz/": {
-  "h": "7bbafae579449c90",
-  "d": "2026-12-03"
+  "h": "f4ccb4916dacd1cf",
+  "d": "2026-12-05"
  },
  "/cocktails/gin-tonic/": {
-  "h": "34164ed940e7bab4",
-  "d": "2026-12-03"
+  "h": "c1a9aa724761500b",
+  "d": "2026-12-05"
  },
  "/cocktails/ginger-mule/": {
-  "h": "484d79857c3bc6f7",
-  "d": "2026-12-03"
+  "h": "160345831bd336c0",
+  "d": "2026-12-05"
  },
  "/cocktails/gochang/": {
-  "h": "7ec34674d086848f",
-  "d": "2026-12-03"
+  "h": "e66975010b1b1366",
+  "d": "2026-12-05"
  },
  "/cocktails/grasshopper/": {
-  "h": "450d5d0b1a900480",
-  "d": "2026-12-03"
+  "h": "4e2d7bb0a2b883fb",
+  "d": "2026-12-05"
  },
  "/cocktails/healing/": {
-  "h": "f52d05cd2dbc9936",
-  "d": "2026-12-03"
+  "h": "3264db901b5806c2",
+  "d": "2026-12-05"
  },
  "/cocktails/honeymoon/": {
-  "h": "fd1b3416472bc2f6",
-  "d": "2026-12-03"
+  "h": "2b81ca4adddf646f",
+  "d": "2026-12-05"
+ },
+ "/cocktails/hot-apple-cider/": {
+  "h": "d8df07ce71f1a034",
+  "d": "2026-12-05"
  },
  "/cocktails/hot-toddy/": {
-  "h": "ef7019a3da78a30c",
-  "d": "2026-12-03"
+  "h": "8a119be693b7fda2",
+  "d": "2026-12-05"
+ },
+ "/cocktails/irish-coffee/": {
+  "h": "86ff9fb147b37162",
+  "d": "2026-12-05"
  },
  "/cocktails/jindo/": {
-  "h": "5b8a82c26ef80436",
-  "d": "2026-12-03"
+  "h": "a64e4cf2261b45a7",
+  "d": "2026-12-05"
  },
  "/cocktails/june-bug/": {
-  "h": "92db432f0cc4961b",
-  "d": "2026-12-03"
+  "h": "1f6f7598a1712a58",
+  "d": "2026-12-05"
  },
  "/cocktails/kir-royal/": {
-  "h": "11dd303ccf95361c",
-  "d": "2026-12-03"
+  "h": "1b0bbe77494287aa",
+  "d": "2026-12-05"
  },
  "/cocktails/kir/": {
-  "h": "4f83ae6685e599ca",
-  "d": "2026-12-03"
+  "h": "850101b8a574980e",
+  "d": "2026-12-05"
  },
  "/cocktails/long-island-iced-tea/": {
-  "h": "feae5fa1e6364683",
-  "d": "2026-12-03"
+  "h": "fa234765cefd8a34",
+  "d": "2026-12-05"
  },
  "/cocktails/mai-tai/": {
-  "h": "d1af4e1fa69fc17a",
-  "d": "2026-12-03"
+  "h": "2f508ee25176e3d4",
+  "d": "2026-12-05"
  },
  "/cocktails/manhattan/": {
-  "h": "8ebf3926d2d43b9a",
-  "d": "2026-12-03"
+  "h": "cb0b8a0accba8a9e",
+  "d": "2026-12-05"
  },
  "/cocktails/margarita/": {
-  "h": "06d009eb1f072cc1",
-  "d": "2026-12-03"
+  "h": "c5095cc1e44d6755",
+  "d": "2026-12-05"
  },
  "/cocktails/martini/": {
-  "h": "e4bc775321c6bd6b",
-  "d": "2026-12-03"
+  "h": "6fddf7a2c846a796",
+  "d": "2026-12-05"
  },
  "/cocktails/mimosa/": {
-  "h": "1637477ace41cc10",
-  "d": "2026-12-03"
+  "h": "24afdd0127563f38",
+  "d": "2026-12-05"
  },
  "/cocktails/mint-julep/": {
-  "h": "b3abbe3ca655bf43",
-  "d": "2026-12-03"
+  "h": "2568887f53293c11",
+  "d": "2026-12-05"
  },
  "/cocktails/mojito/": {
-  "h": "06379d45c24fb2ca",
-  "d": "2026-12-03"
+  "h": "5edfed153322bba4",
+  "d": "2026-12-05"
  },
  "/cocktails/moscow-mule/": {
-  "h": "5f05d2b660f52371",
-  "d": "2026-12-03"
+  "h": "ddcda6a39db50634",
+  "d": "2026-12-05"
  },
  "/cocktails/mulled-wine/": {
-  "h": "c242198f896dfd2a",
-  "d": "2026-12-03"
+  "h": "0ad10dfe72d8f608",
+  "d": "2026-12-05"
  },
  "/cocktails/negroni/": {
-  "h": "55eaf02f74c66a96",
-  "d": "2026-12-03"
+  "h": "d7db97a9c1434ddd",
+  "d": "2026-12-05"
  },
  "/cocktails/new-york/": {
-  "h": "32b030eac5a60f34",
-  "d": "2026-12-03"
+  "h": "160f9af5a37d5eec",
+  "d": "2026-12-05"
  },
  "/cocktails/old-fashioned/": {
-  "h": "ab84bdff1b4a16a9",
-  "d": "2026-12-03"
+  "h": "b44ab468d5090c8c",
+  "d": "2026-12-05"
  },
  "/cocktails/paloma/": {
-  "h": "26583ae0c6eb61ab",
-  "d": "2026-12-03"
+  "h": "beaa3b28e5b61f35",
+  "d": "2026-12-05"
  },
  "/cocktails/pina-colada/": {
-  "h": "bd2e20319f8a2471",
-  "d": "2026-12-03"
+  "h": "32c29fc9eb093bbc",
+  "d": "2026-12-05"
  },
  "/cocktails/pousse-cafe/": {
-  "h": "f40dc84ca2b76bc4",
-  "d": "2026-12-03"
+  "h": "d7f1397d3bdf5a4c",
+  "d": "2026-12-05"
  },
  "/cocktails/puppy-love/": {
-  "h": "0f37babb34628615",
-  "d": "2026-12-03"
+  "h": "01f485a28ed6a899",
+  "d": "2026-12-05"
  },
  "/cocktails/rusty-nail/": {
-  "h": "d5527a02b81adeda",
-  "d": "2026-12-03"
+  "h": "71f9d11bb4fa0bbd",
+  "d": "2026-12-05"
  },
  "/cocktails/seabreeze/": {
-  "h": "748747a12e44ebc5",
-  "d": "2026-12-03"
+  "h": "bf90633714d566ca",
+  "d": "2026-12-05"
  },
  "/cocktails/shirley-temple/": {
-  "h": "dac82e2e25c966ad",
-  "d": "2026-12-03"
+  "h": "2c7cc330b58497d6",
+  "d": "2026-12-05"
  },
  "/cocktails/sidecar/": {
-  "h": "3e31979a76853a05",
-  "d": "2026-12-03"
+  "h": "05e2ac3203797b16",
+  "d": "2026-12-05"
  },
  "/cocktails/singapore-sling/": {
-  "h": "904517556da7345f",
-  "d": "2026-12-03"
+  "h": "09f9138b487600c4",
+  "d": "2026-12-05"
  },
  "/cocktails/tequila-sunrise/": {
-  "h": "dc426167e025e690",
-  "d": "2026-12-03"
+  "h": "37612aa3b6edcfb7",
+  "d": "2026-12-05"
  },
  "/cocktails/tom-collins/": {
-  "h": "5ff483f2dce8ae10",
-  "d": "2026-12-03"
+  "h": "bc7fce875b35eb64",
+  "d": "2026-12-05"
  },
  "/cocktails/virgin-colada/": {
-  "h": "e2c19ced62137b8e",
-  "d": "2026-12-03"
+  "h": "53d438e56779024f",
+  "d": "2026-12-05"
  },
  "/cocktails/virgin-fruit-punch/": {
-  "h": "da50c884852f842c",
-  "d": "2026-12-03"
+  "h": "98b22096f7835a95",
+  "d": "2026-12-05"
  },
  "/cocktails/virgin-mary/": {
-  "h": "e5274f92dbfd40db",
-  "d": "2026-12-03"
+  "h": "6170f2d5c21603bf",
+  "d": "2026-12-05"
  },
  "/cocktails/virgin-mojito/": {
-  "h": "4c1598ac1e65210b",
-  "d": "2026-12-03"
+  "h": "d1d7f36c71d2d0a5",
+  "d": "2026-12-05"
  },
  "/cocktails/virgin-mulled-wine/": {
-  "h": "c1493ae9dcae68b6",
-  "d": "2026-12-03"
+  "h": "19fca9687cce925d",
+  "d": "2026-12-05"
  },
  "/cocktails/whiskey-sour/": {
-  "h": "e652f4ac1f7a934a",
-  "d": "2026-12-03"
+  "h": "4344eef985cabcab",
+  "d": "2026-12-05"
  },
  "/cocktails/whisky-highball/": {
-  "h": "4ae941180c0fd8d1",
-  "d": "2026-12-03"
+  "h": "7b41dc578d9a968d",
+  "d": "2026-12-05"
+ },
+ "/cocktails/white-russian/": {
+  "h": "e69accddfbbaf3fc",
+  "d": "2026-12-05"
  },
  "/contact/": {
   "h": "66aab2f5bda9f691",
@@ -468,52 +484,56 @@
   "d": "2026-12-03"
  },
  "/magazine/": {
-  "h": "40e78790db4f02fd",
-  "d": "2026-12-01"
+  "h": "d82bdbea8fdb82a2",
+  "d": "2026-12-05"
  },
  "/magazine/beaujolais-nouveau/": {
-  "h": "e138041c234d2e60",
-  "d": "2026-12-01"
+  "h": "f3b140c82e53d8fe",
+  "d": "2026-12-05"
  },
  "/magazine/charcuterie-board-guide/": {
-  "h": "9847a9305583ba8e",
-  "d": "2026-12-01"
+  "h": "93bd695d76817489",
+  "d": "2026-12-05"
  },
  "/magazine/christmas-cocktails/": {
-  "h": "8d3ae44d24150218",
-  "d": "2026-12-01"
+  "h": "697f786668d8f50b",
+  "d": "2026-12-05"
  },
  "/magazine/convenience-store-mocktails/": {
-  "h": "25b3677572330bdf",
-  "d": "2026-12-01"
+  "h": "95d5ebc53d390c87",
+  "d": "2026-12-05"
  },
  "/magazine/halloween-party/": {
-  "h": "732da1086749fba6",
-  "d": "2026-12-01"
+  "h": "5af2d8ca82cc39dd",
+  "d": "2026-12-05"
  },
  "/magazine/highball-at-home/": {
-  "h": "3a15112878c4f6b1",
-  "d": "2026-12-01"
+  "h": "c191ce91f4f559ad",
+  "d": "2026-12-05"
  },
  "/magazine/how-to-drink-vodka/": {
-  "h": "0b12719b3ac57421",
-  "d": "2026-12-01"
+  "h": "060b1108109bca6d",
+  "d": "2026-12-05"
  },
  "/magazine/mocktail-party/": {
-  "h": "52d2239f0fcb793e",
-  "d": "2026-12-01"
+  "h": "38fc69b0243723c8",
+  "d": "2026-12-05"
  },
  "/magazine/suneung-party/": {
-  "h": "bb32407f00c8bb97",
-  "d": "2026-12-01"
+  "h": "7a477185ab8557f0",
+  "d": "2026-12-05"
  },
  "/magazine/vodka-cocktails/": {
-  "h": "476f3744fa346084",
-  "d": "2026-12-01"
+  "h": "c258168b38647f38",
+  "d": "2026-12-05"
+ },
+ "/magazine/winter-seafood-pairing/": {
+  "h": "75ca348d698a267c",
+  "d": "2026-12-05"
  },
  "/magazine/year-end-party/": {
-  "h": "86c466bf85c83133",
-  "d": "2026-12-01"
+  "h": "41d08753086025be",
+  "d": "2026-12-05"
  },
  "/party/": {
   "h": "2b0d4f825a331fee",
@@ -572,8 +592,8 @@
   "d": "2026-10-22"
  },
  "/spirits/brandy/": {
-  "h": "a04fc72b239100b7",
-  "d": "2026-10-22"
+  "h": "b01ea71885967791",
+  "d": "2026-12-05"
  },
  "/spirits/gin/": {
   "h": "9e3b5aa1f7c78217",
