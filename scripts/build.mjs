@@ -470,6 +470,9 @@ function spiritPage(sp){
   const foods = D.FOOD.filter(f=>f.pairsWith.includes(sp.id)).slice(0, 4);
   const qs = relatedQuiz(sp);
   const same = D.SPIRITS.filter(x=>x.cat===sp.cat && x.id!==sp.id);
+  // 이 주종 페이지로 링크한 공개 매거진 (서로 링크해서 검색엔진이 페이지 역할을 구분하게): 제목에 주종 이름이 있는 글 먼저, 최신순 3편까지
+  const mags = MAG.filter(a=>a.sections.some(([, h])=>h.includes(`href="/spirits/${sp.id}/"`)))
+    .sort((a, b)=>(b.h1.includes(sp.ko) - a.h1.includes(sp.ko)) || b.date.localeCompare(a.date)).slice(0, 3);
   const body = `    ${c.nav}
     <article class="item">
       <div class="media" style="--liq:${sp.liquid}">${photo
@@ -500,6 +503,10 @@ function spiritPage(sp){
         </section>
       </div>
     </article>
+    ${mags.length ? `<section class="more">
+      <div class="sec-h"><h2>${esc(nm)} 더 알아보기</h2><a class="prog" href="/magazine/">매거진 →</a></div>
+      <ul class="mlist">${mags.map(magRow).join('')}</ul>
+    </section>` : ''}
     ${qs.length ? `<section class="more">
       <div class="sec-h"><h2>${esc(spiritNames(sp)[0])} 관련 필기 예상문제</h2><a class="prog" href="/quiz/">전체 ${QUIZ.length}문제 →</a></div>
       ${miniQuiz(qs)}
