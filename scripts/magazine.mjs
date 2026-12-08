@@ -49,7 +49,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'집에서 만드는 하이볼, 비율 하나만 기억하세요',
     desc:'하이볼 황금비율 1:3~4, 맛있게 만드는 순서, 편의점 탄산 · 과일 조합 5가지와 위스키 고르는 법.',
     lead:'하이볼은 증류주에 탄산을 길게 채운 술이에요. 재료는 단순한데, 비율과 온도, 탄산을 붓는 방법에 따라 맛이 크게 달라져요. 처음 만드는 날에도 바에서 마시는 맛에 가깝게 만드는 방법을 정리했어요.',
-    cover:['cocktails', 'whisky-highball'],
+    cover:['magazine', 'highball-at-home-cover'],
     keywords:['하이볼 만들기', '하이볼 비율', '위스키 하이볼', '하이볼 레시피', '편의점 하이볼'],
     sections:[
       ['황금비율은 위스키 1 : 탄산 3~4', `
@@ -111,7 +111,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'집에서 즐기는 할로윈 파티, 색으로 고르는 칵테일과 안주',
     desc:'핏빛 · 검정 · 초록 칵테일 고르는 법, 무알콜 메뉴, 손 덜 가는 할로윈 안주와 일주일 전부터의 준비 순서.',
     lead:'할로윈 파티는 메뉴를 새로 배울 필요가 없어요. 익숙한 칵테일과 안주도 색과 장식만 바꾸면 충분히 할로윈다워져요. 붐비는 거리 대신 집에서 편하게 즐기는 할로윈 홈파티를 준비해 보세요.',
-    cover:['cocktails', 'bloody-mary'],
+    cover:['magazine', 'halloween-party-cover'],
     keywords:['할로윈 칵테일', '할로윈 홈파티', '할로윈 파티 음식', '할로윈 파티 준비'],
     sections:[
       ['칵테일은 색으로 고르세요', `
@@ -167,7 +167,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'술 없이도 파티처럼, 무알콜 칵테일 8가지',
     desc:'목테일(무알콜 칵테일) 레시피 8가지. 버진 모히토, 셜리 템플 등 집에서 쉽게 만드는 법과 술 같은 맛을 내는 팁.',
     lead:'요즘은 술자리에서 무알콜 음료를 고르는 사람이 많아졌어요. 운전하는 친구, 임신 중인 손님, 술을 쉬고 있는 사람도 같은 잔으로 건배할 수 있게 집에서 쉽게 만드는 무알콜 칵테일(목테일)을 모았어요.',
-    cover:['cocktails', 'virgin-mojito'],
+    cover:['magazine', 'mocktail-party-cover'],
     keywords:['무알콜 칵테일', '목테일 레시피', '논알콜 칵테일', '무알콜 음료 파티'],
     sections:[
       ['무알콜과 비알콜은 달라요', `
@@ -216,7 +216,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'보졸레 누보, 올해 첫 와인을 집에서 맛있게',
     desc:'2026년 보졸레 누보는 11월 19일 출시. 살짝 차게 마시는 온도, 잔 고르기, 치즈부터 족발까지 어울리는 안주.',
     lead:'보졸레 누보는 그해 수확한 포도로 만든 첫 와인이에요. 무겁고 복잡한 와인이 아니라서 와인을 잘 몰라도 부담 없이 즐기기 좋아요. 출시일에 맞춰 집에서 가볍게 열어 보는 법을 정리했어요.',
-    cover:['spirits', 'wine'],
+    cover:['magazine', 'beaujolais-nouveau-cover'],
     keywords:['보졸레 누보', '보졸레 누보 출시일', '보졸레 누보 마시는 법', '보졸레 누보 안주'],
     sections:[
       ['보졸레 누보는 어떤 와인인가요', `
@@ -259,7 +259,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'수능 끝난 날, 술 없이 신나는 홈파티',
     desc:'수능 끝난 수험생을 위한 무알콜 칵테일 4가지와 분식 · 튀김 메뉴, 영화 · 게임 홈파티 준비 순서.',
     lead:'시험이 끝난 날은 그동안 고생한 만큼 신나게 축하해 주고 싶죠. 고3 수험생은 대부분 아직 청소년이라 술은 빼고, 대신 칵테일처럼 예쁜 무알콜 음료와 좋아하는 음식으로 파티를 차려 보세요.',
-    cover:['cocktails', 'shirley-temple'],
+    cover:['magazine', 'suneung-party-cover'],
     keywords:['수능 끝 파티', '수능 끝나고', '수험생 파티 음식', '무알콜 칵테일'],
     sections:[
       ['칵테일 잔에 담는 무알콜 4가지', `
@@ -296,7 +296,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'집에서 하는 송년회, 술 한 병으로 칵테일 네 가지',
     desc:'진 한 병으로 만드는 칵테일 4가지, 미리 섞어 두는 피처 칵테일, 든든한 안주와 손님 귀가까지 챙기는 송년회 준비.',
     lead:'연말 모임을 집에서 하면 시끄러운 식당보다 이야기하기 편하고, 비용도 아낄 수 있어요. 술을 여러 병 사지 않고 한 병으로 여러 칵테일을 만드는 방법과 호스트가 덜 바쁜 진행 순서를 정리했어요.',
-    cover:['cocktails', 'negroni'],
+    cover:['magazine', 'year-end-party-cover'],
     keywords:['송년회 홈파티', '연말 홈파티', '홈파티 칵테일', '송년회 메뉴'],
     sections:[
       ['진 한 병이면 네 가지가 돼요', `
@@ -343,7 +343,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'크리스마스 홈파티 칵테일, 분위기별 12가지',
     desc:'따뜻한 뱅쇼와 핫 토디, 빨강 · 초록 칵테일, 디저트 칵테일, 아이와 함께 마시는 무알콜까지 크리스마스 메뉴 12가지.',
     lead:'크리스마스 파티 메뉴는 분위기로 고르면 쉬워요. 들어오자마자 건네는 따뜻한 한 잔, 사진이 예쁜 빨강 · 초록 칵테일, 케이크와 함께하는 디저트 칵테일, 아이와 함께 마실 무알콜까지 순서대로 골랐어요.',
-    cover:['cocktails', 'mulled-wine'],
+    cover:['magazine', 'christmas-cocktails-cover'],
     keywords:['크리스마스 칵테일', '크리스마스 홈파티', '뱅쇼 만들기', '연말 칵테일'],
     sections:[
       ['들어오자마자 건네는 따뜻한 한 잔', `
@@ -376,7 +376,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'보드카 한 병으로 만드는 칵테일 8가지',
     desc:'모스코 뮬, 코스모폴리탄, 블랙 러시안까지 보드카 칵테일 8가지를 난이도와 도수별로 골랐어요. 편의점 조합도 함께.',
     lead:'보드카는 향과 맛이 거의 없어서 무엇과 섞어도 재료 맛을 그대로 살려 줘요. 그래서 칵테일을 처음 만들 때 가장 실패가 적은 술이에요. 셰이커 없이 잔에 붓기만 하면 되는 것부터 홈파티에서 분위기를 내는 한 잔까지, 보드카 칵테일 8가지를 골랐어요.',
-    cover:['cocktails', 'moscow-mule'],
+    cover:['magazine', 'vodka-cocktails-cover'],
     keywords:['보드카 칵테일', '보드카 칵테일 추천', '보드카 칵테일 레시피', '보드카 섞어 마시기'],
     sections:[
       ['잔에 붓기만 하면 되는 4가지', `
@@ -425,7 +425,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'보드카 맛있게 마시는 법, 온도와 비율이 전부예요',
     desc:'보드카는 냉동실에 차갑게 두고 마셔요. 스트레이트로 마시는 법, 섞어 마시는 비율, 어울리는 안주와 보관법.',
     lead:'보드카는 도수가 40도 안팎이라 처음 마시면 독하게 느껴져요. 하지만 온도만 잘 맞추면 훨씬 부드러워지고, 섞는 비율만 알면 어떤 음료와도 잘 어울려요. 보드카를 맛있게 마시는 법을 차근차근 정리했어요.',
-    cover:['spirits', 'vodka'],
+    cover:['magazine', 'how-to-drink-vodka-cover'],
     keywords:['보드카 마시는 법', '보드카 맛있게 먹는 법', '보드카 냉동실', '보드카 섞어 마시기'],
     sections:[
       ['먼저, 냉동실에 넣어 두세요', `
@@ -468,7 +468,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'편의점 음료로 만드는 무알콜 칵테일 6가지',
     desc:'사이다, 진저에일, 아이스티처럼 편의점에서 파는 음료만 섞어 만드는 무알콜 칵테일 6가지와 맛있게 섞는 요령.',
     lead:'무알콜 칵테일을 만들려고 시럽과 재료를 따로 살 필요는 없어요. 편의점에서 파는 음료 두세 가지와 얼음컵만 있으면 충분해요. 연말 모임에서 운전하는 친구, 술을 쉬는 사람과 함께 마시기 좋은 조합 6가지를 골랐어요.',
-    cover:['cocktails', 'arnold-palmer'],
+    cover:['magazine', 'convenience-store-mocktails-cover'],
     keywords:['편의점 무알콜 칵테일', '무알콜 칵테일 만들기', '편의점 음료 조합', '논알콜 칵테일'],
     sections:[
       ['준비물은 얼음컵 하나', `
@@ -666,7 +666,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'추운 날 손이 가는 따뜻한 칵테일 7가지',
     desc:'뱅쇼, 핫 토디, 아이리시 커피, 에그노그와 무알콜 뱅쇼 · 핫 애플 사이다까지 겨울 핫드링크 7가지와 맛있게 데우는 요령.',
     lead:'추운 날 손님이 들어서자마자 따뜻한 잔을 건네면 그것만으로 환영 인사가 돼요. 와인, 위스키, 브랜디로 만드는 따뜻한 칵테일 다섯 가지와, 술 없이도 같은 기분을 낼 수 있는 무알콜 핫드링크 두 가지를 모았어요.',
-    cover:['cocktails', 'hot-toddy'],
+    cover:['magazine', 'warm-winter-drinks-cover'],
     keywords:['따뜻한 칵테일', '겨울 칵테일', '핫드링크', '뱅쇼 만들기', '아이리시 커피'],
     sections:[
       ['맛있게 데우는 3가지 요령', `
