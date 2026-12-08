@@ -6,7 +6,7 @@ window.JIGGER_DATA = (function(){
 
 /* 예약 공개: 칵테일 · 안주에 from:'YYYY-MM-DD'를 붙이면 그날 이후에 빌드(커밋)해야 사이트에 보여요.
    BUILT는 scripts/build.mjs가 빌드할 때마다 오늘 날짜(한국 시간)로 바꿔 적어요. 직접 고치지 마세요. */
-const BUILT = '2026-12-05';
+const BUILT = '2026-12-08';
 const live = x => !x.from || x.from <= BUILT;
 
 /* 검색에서 자주 쓰는 다른 표기 (조주기능사 시험 표기는 EXAM의 ko로 따로 검색돼요) */
