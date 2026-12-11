@@ -714,7 +714,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'실패 없는 연말 술 선물, 받는 사람부터 생각해요',
     desc:'받는 사람의 취향과 예산에 맞춰 와인, 위스키, 전통주 선물을 고르는 법. 3만 원대부터 10만 원 이상까지, 함께 주면 좋은 것.',
     lead:'연말에는 고마운 사람에게 술을 선물할 일이 많아요. 하지만 술은 취향을 많이 타서, 비싼 술보다 받는 사람에게 맞는 술이 더 반가워요. 누구에게 주는지, 얼마를 쓸지에 따라 고르는 법을 정리했어요.',
-    cover:['spirits', 'whisky'],
+    cover:['magazine', 'year-end-gift-liquor-cover'],
     keywords:['술 선물', '연말 술 선물', '와인 선물 추천', '위스키 선물', '전통주 선물'],
     sections:[
       ['먼저 받는 사람을 떠올려요', `
@@ -760,7 +760,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'홈파티 잔과 도구, 처음엔 이것만 있으면 돼요',
     desc:'지거, 셰이커, 바 스푼 세 가지와 잔 세 종류면 집에서 웬만한 칵테일을 다 만들어요. 없을 때 쓰는 대체 도구와 얼음 준비까지.',
     lead:'칵테일을 만들려면 도구가 많이 필요할 것 같지만, 처음에는 세 가지면 충분해요. 잔도 세 종류만 있으면 대부분의 칵테일을 담을 수 있어요. 홈파티 전에 무엇을 사고 무엇은 집에 있는 걸로 대신할지 정리했어요.',
-    cover:['cocktails', 'martini'],
+    cover:['magazine', 'home-bar-tools-cover'],
     keywords:['칵테일 도구', '홈바 도구', '칵테일 잔 종류', '지거 사용법', '홈파티 준비물'],
     sections:[
       ['꼭 필요한 도구 3가지', `
@@ -814,7 +814,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'스파클링 와인, 고르는 법부터 펑 소리 없이 따는 법까지',
     desc:'샴페인 · 크레망 · 까바 · 프로세코의 차이, 브뤼 같은 당도 표기 읽는 법, 차갑게 하는 시간, 코르크 안전하게 따는 법과 남은 와인 보관.',
     lead:'연말 건배에는 역시 기포가 있어야 해요. 그런데 와인 코너에 가면 샴페인, 까바, 프로세코, 브뤼, 엑스트라 드라이 같은 말이 한꺼번에 쏟아져요. 무엇을 고르면 되는지, 그리고 다치지 않고 안전하게 따는 법까지 정리했어요.',
-    cover:['cocktails', 'mimosa'],
+    cover:['magazine', 'sparkling-wine-guide-cover'],
     keywords:['스파클링 와인 추천', '샴페인 따는 법', '프로세코 까바 차이', '브뤼 뜻', '연말 와인'],
     sections:[
       ['종류: 어디서, 어떻게 만들었나', `
@@ -873,7 +873,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'크리스마스 케이크에 어울리는 술, 케이크별로 골라요',
     desc:'딸기 생크림, 초콜릿, 치즈케이크, 티라미수, 슈톨렌까지 크리스마스 디저트별로 어울리는 와인 · 칵테일과 무알콜 음료.',
     lead:'크리스마스 저녁의 마지막은 케이크예요. 케이크 옆에 어울리는 술 한 잔을 두면 디저트가 하나의 코스처럼 완성돼요. 많이 먹는 케이크 종류별로 어울리는 술과, 아이와 함께 마실 무알콜 음료까지 골랐어요.',
-    cover:['cocktails', 'brandy-alexander'],
+    cover:['magazine', 'christmas-dessert-pairing-cover'],
     keywords:['케이크 와인 페어링', '크리스마스 디저트', '디저트 칵테일', '케이크와 어울리는 술'],
     sections:[
       ['페어링 기본 원칙 하나', `
@@ -918,7 +918,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     h1:'새해 카운트다운 홈파티, 자정까지 시간표대로',
     desc:'12월 31일 밤 9시부터 자정 건배, 새벽 야식까지. 시간대별 메뉴와 건배주, 무알콜 메뉴, 귀가까지 챙기는 카운트다운 파티 준비.',
     lead:'12월 31일 밤은 길어요. 저녁부터 자정까지 서너 시간을 함께 보내니, 처음부터 모든 걸 꺼내기보다 시간에 맞춰 메뉴를 나눠 내는 게 좋아요. 손님이 도착할 때부터 자정 건배, 새벽 야식까지 시간표로 정리했어요.',
-    cover:['cocktails', 'kir'],
+    cover:['magazine', 'new-year-countdown-cover'],
     keywords:['카운트다운 파티', '새해 홈파티', '연말 홈파티 메뉴', '새해 건배주', '12월 31일'],
     sections:[
       ['시간표로 보는 카운트다운 파티', `

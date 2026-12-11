@@ -484,60 +484,64 @@
   "d": "2026-12-03"
  },
  "/magazine/": {
-  "h": "3ec9a6b0fefb3de1",
-  "d": "2026-12-08"
+  "h": "35cb51e1e0ccfe16",
+  "d": "2026-12-11"
  },
  "/magazine/beaujolais-nouveau/": {
-  "h": "3afae85b0efff944",
-  "d": "2026-12-08"
+  "h": "0f32ade827d17f6a",
+  "d": "2026-12-11"
  },
  "/magazine/charcuterie-board-guide/": {
-  "h": "7eb04205bc192b78",
-  "d": "2026-12-08"
+  "h": "20633c5d27202ed9",
+  "d": "2026-12-11"
  },
  "/magazine/christmas-cocktails/": {
-  "h": "7b3c0b8a0100e6a5",
-  "d": "2026-12-08"
+  "h": "898eaac9a0d5ca51",
+  "d": "2026-12-11"
  },
  "/magazine/convenience-store-mocktails/": {
-  "h": "db1f29be5b707398",
-  "d": "2026-12-08"
+  "h": "5583674e7279143c",
+  "d": "2026-12-11"
  },
  "/magazine/halloween-party/": {
-  "h": "1680c172de06bb1c",
-  "d": "2026-12-08"
+  "h": "6ec9f2413d9e2249",
+  "d": "2026-12-11"
  },
  "/magazine/highball-at-home/": {
-  "h": "b021ac3289278fac",
-  "d": "2026-12-08"
+  "h": "a01ab75754d48da1",
+  "d": "2026-12-11"
  },
  "/magazine/how-to-drink-vodka/": {
-  "h": "52ac1de16c80ec4a",
-  "d": "2026-12-08"
+  "h": "7d5a20e59fdad8de",
+  "d": "2026-12-11"
  },
  "/magazine/mocktail-party/": {
-  "h": "2e9ff930fc96d1c6",
-  "d": "2026-12-08"
+  "h": "d4f92c69ca0d4d8d",
+  "d": "2026-12-11"
  },
  "/magazine/suneung-party/": {
-  "h": "4e5489bc6e7838ab",
-  "d": "2026-12-08"
+  "h": "3bcf0273b98d1f32",
+  "d": "2026-12-11"
  },
  "/magazine/vodka-cocktails/": {
-  "h": "4f075ac36ec5ccd6",
-  "d": "2026-12-08"
+  "h": "8d3bcf7ae8d5ab2e",
+  "d": "2026-12-11"
  },
  "/magazine/warm-winter-drinks/": {
-  "h": "eb10a1c13752c975",
-  "d": "2026-12-08"
+  "h": "6431cd8d0c5ff0c4",
+  "d": "2026-12-11"
  },
  "/magazine/winter-seafood-pairing/": {
-  "h": "d2d601b6047f0d3b",
-  "d": "2026-12-08"
+  "h": "31f217b442d3ab59",
+  "d": "2026-12-11"
+ },
+ "/magazine/year-end-gift-liquor/": {
+  "h": "de66a2704615f20e",
+  "d": "2026-12-11"
  },
  "/magazine/year-end-party/": {
-  "h": "b3ab5d5a0dd9724b",
-  "d": "2026-12-08"
+  "h": "d15e2b869827a60f",
+  "d": "2026-12-11"
  },
  "/party/": {
   "h": "2b0d4f825a331fee",
@@ -612,8 +616,8 @@
   "d": "2026-12-08"
  },
  "/spirits/soju/": {
-  "h": "a27eca209c01d9cd",
-  "d": "2026-12-08"
+  "h": "6e4471b56c7b5177",
+  "d": "2026-12-11"
  },
  "/spirits/takju/": {
   "h": "8288ebb14deed830",
@@ -628,16 +632,16 @@
   "d": "2026-12-08"
  },
  "/spirits/whisky/": {
-  "h": "bebdbc63310fa861",
-  "d": "2026-12-08"
+  "h": "805a06ccd6dd5091",
+  "d": "2026-12-11"
  },
  "/spirits/wine/": {
-  "h": "89bda7f06400cd0e",
-  "d": "2026-12-08"
+  "h": "84c4f54edf6d95ba",
+  "d": "2026-12-11"
  },
  "/spirits/yakju/": {
-  "h": "cecc8f474dd94e7b",
-  "d": "2026-12-08"
+  "h": "b1b80f4ee6b051df",
+  "d": "2026-12-11"
  },
  "/tasting/my/": {
   "h": "3f5e38c1134fb026",
