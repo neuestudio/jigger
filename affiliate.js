@@ -33,7 +33,11 @@ window.AFFILIATE = {
     flute:       {name: '샴페인 플루트 잔',     url: 'https://link.coupang.com/a/jESaf7Rd6W'},
     rocks:       {name: '올드 패션드 잔',       url: ''},
     highball:    {name: '하이볼 잔',            url: ''},
-    stopper:     {name: '샴페인 스토퍼',        url: 'https://link.coupang.com/a/jER8p4qX4m'}
+    stopper:     {name: '샴페인 스토퍼',        url: 'https://link.coupang.com/a/jER8p4qX4m'},
+    mulledkit:   {name: '뱅쇼 재료 세트',       url: 'https://link.coupang.com/a/jEUaHh2AXA'},
+    heatmug:     {name: '내열유리 머그',        url: 'https://link.coupang.com/a/jEUhHnsu9k'},
+    martini:     {name: '마티니 잔',            url: 'https://link.coupang.com/a/jEUiUWJt8e'},
+    grenadine:   {name: '그레나딘 시럽',        url: 'https://link.coupang.com/a/jEUlqS2FxI'}
   },
   toolsFor: function (r) {
     var ids = ['jigger'];

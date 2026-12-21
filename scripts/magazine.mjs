@@ -349,10 +349,12 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
       ['들어오자마자 건네는 따뜻한 한 잔', `
         <p>추운 날 손님을 맞을 때는 따뜻한 술이 가장 반가워요. 와인으로 만드는 ${r('mulled-wine')}는 한 냄비 끓여 두면 여러 잔을 바로 낼 수 있고, 위스키에 꿀과 레몬을 넣은 ${r('hot-toddy')}는 한 잔씩 금방 만들 수 있어요.</p>
         ${g(['c', 'mulled-wine', '한 냄비로 여러 잔'], ['c', 'hot-toddy', '위스키 · 꿀 · 레몬'])}
-        <p class="note">뱅쇼는 끓이지 말고 김이 오를 정도로만 데우세요. 펄펄 끓이면 향이 날아가고 떫어져요.</p>`],
+        <p class="note">뱅쇼는 끓이지 말고 김이 오를 정도로만 데우세요. 펄펄 끓이면 향이 날아가고 떫어져요.</p>
+        ${buy('mulledkit', 'heatmug')}`],
       ['사진이 예쁜 빨강 · 초록', `
         ${g(['c', 'cosmopolitan', '크랜베리 빨강'], ['c', 'kir', '와인빛 분홍'], ['c', 'grasshopper', '민트 초콜릿 초록'], ['c', 'apple-martini', '사과 초록'])}
-        <p>로즈마리 한 줄기를 꽂으면 작은 트리처럼 보이고, 잔 테두리에 설탕을 묻히면 눈이 쌓인 것 같은 장식이 돼요.</p>`],
+        <p>로즈마리 한 줄기를 꽂으면 작은 트리처럼 보이고, 잔 테두리에 설탕을 묻히면 눈이 쌓인 것 같은 장식이 돼요.</p>
+        ${buy('martini')}`],
       ['케이크와 함께하는 디저트 칵테일', `
         ${g(['c', 'brandy-alexander', '초콜릿 · 크림'], ['c', 'espresso-martini', '커피와 함께'], ['c', 'b-52', '층이 예쁜 한 잔'])}
         <p>달콤하고 진해서 식사 뒤 작은 잔으로 한 잔씩 내기 좋아요. ${f('chocolate')}와도 잘 어울려요.</p>`],
@@ -360,7 +362,8 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
         ${g(['c', 'mimosa', '브런치 파티라면'], ['c', 'aperol-spritz', '쌉쌀한 주황'])}
         <p>도수가 낮은 스파클링 칵테일로 시작하면 긴 저녁 동안 부담이 적어요.</p>`],
       ['아이도 함께 건배', `
-        <p>가족 파티라면 같은 잔에 담은 무알콜 메뉴를 꼭 준비하세요. 빨간 ${r('shirley-temple')}는 크리스마스 색 그대로예요. 더 많은 메뉴는 <a href="/magazine/mocktail-party/">무알콜 칵테일 가이드</a>에 있어요.</p>`],
+        <p>가족 파티라면 같은 잔에 담은 무알콜 메뉴를 꼭 준비하세요. 빨간 ${r('shirley-temple')}는 크리스마스 색 그대로예요. 더 많은 메뉴는 <a href="/magazine/mocktail-party/">무알콜 칵테일 가이드</a>에 있어요.</p>
+        ${buy('grenadine')}`],
       ['크리스마스 안주', `
         ${g(['f', 'steak', '파티의 메인'], ['f', 'salmon', '한입 카나페'], ['f', 'cheese', '와인과 함께'], ['f', 'garlic-bread', '모두가 좋아하는'])}
         <p>연말 홈파티 준비물과 순서는 ${p('holiday')}, 인원에 맞춘 장보기 계산은 <a href="/party/plan/">내 파티 만들기</a>에서 볼 수 있어요. 송년 모임이라면 <a href="/magazine/year-end-party/">송년회 홈파티 준비</a>도 참고하세요.</p>`]
