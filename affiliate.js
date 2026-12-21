@@ -30,10 +30,10 @@ window.AFFILIATE = {
     nuts:        {name: '무염 믹스넛',          url: ''},
     olives:      {name: '그린 올리브',          url: ''},
     board:       {name: '원목 서빙 보드',       url: ''},
-    flute:       {name: '샴페인 플루트 잔',     url: ''},
+    flute:       {name: '샴페인 플루트 잔',     url: 'https://link.coupang.com/a/jESaf7Rd6W'},
     rocks:       {name: '올드 패션드 잔',       url: ''},
     highball:    {name: '하이볼 잔',            url: ''},
-    stopper:     {name: '샴페인 스토퍼',        url: ''}
+    stopper:     {name: '샴페인 스토퍼',        url: 'https://link.coupang.com/a/jER8p4qX4m'}
   },
   toolsFor: function (r) {
     var ids = ['jigger'];
