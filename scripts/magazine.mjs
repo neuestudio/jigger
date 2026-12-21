@@ -808,7 +808,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     memo:''
   },
   {
-    id:'sparkling-wine-guide', date:'2026-12-21', updated:'2026-12-21',
+    id:'sparkling-wine-guide', date:'2026-12-18', updated:'2026-12-18',
     eyebrow:'Sparkling Wine 101',
     title:'스파클링 와인 고르는 법과 안전하게 따는 법 | 지거바',
     h1:'스파클링 와인, 고르는 법부터 펑 소리 없이 따는 법까지',
