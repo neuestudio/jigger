@@ -288,8 +288,8 @@
   "d": "2026-10-22"
  },
  "/food/": {
-  "h": "feac4b0060ceb8a8",
-  "d": "2026-12-03"
+  "h": "537b65536d4006c4",
+  "d": "2026-12-21"
  },
  "/food/acorn-jelly/": {
   "h": "eff9eedca38484ee",
@@ -484,68 +484,72 @@
   "d": "2026-12-03"
  },
  "/magazine/": {
-  "h": "82b02661ac1381b6",
-  "d": "2026-12-15"
+  "h": "3cfc74e3912386fa",
+  "d": "2026-12-21"
  },
  "/magazine/beaujolais-nouveau/": {
-  "h": "3e232940b78a8cc2",
-  "d": "2026-12-15"
+  "h": "066b22f40a473deb",
+  "d": "2026-12-21"
  },
  "/magazine/charcuterie-board-guide/": {
-  "h": "38dc342cf35a44fc",
-  "d": "2026-12-15"
+  "h": "0cde4d1786e06f69",
+  "d": "2026-12-21"
  },
  "/magazine/christmas-cocktails/": {
-  "h": "bf12bccf0a79d8f8",
-  "d": "2026-12-15"
+  "h": "479c351f6c2fd438",
+  "d": "2026-12-21"
  },
  "/magazine/convenience-store-mocktails/": {
-  "h": "196e13173d8e12a2",
-  "d": "2026-12-15"
+  "h": "38d1271e0252673e",
+  "d": "2026-12-21"
  },
  "/magazine/halloween-party/": {
-  "h": "722d96d480f77dae",
-  "d": "2026-12-15"
+  "h": "19e00c373ef87134",
+  "d": "2026-12-21"
  },
  "/magazine/highball-at-home/": {
-  "h": "ec749326a23bc41d",
-  "d": "2026-12-15"
+  "h": "c42584bc096259de",
+  "d": "2026-12-21"
  },
  "/magazine/home-bar-tools/": {
-  "h": "d34668fb76457978",
-  "d": "2026-12-15"
+  "h": "f237ac45dadfae09",
+  "d": "2026-12-21"
  },
  "/magazine/how-to-drink-vodka/": {
-  "h": "eebeeb40faa53e8e",
-  "d": "2026-12-15"
+  "h": "b57fceeb451f6309",
+  "d": "2026-12-21"
  },
  "/magazine/mocktail-party/": {
-  "h": "e6be38471ac26e7a",
-  "d": "2026-12-15"
+  "h": "b1b46951e0f7fec5",
+  "d": "2026-12-21"
+ },
+ "/magazine/sparkling-wine-guide/": {
+  "h": "4dd209311e6d164c",
+  "d": "2026-12-21"
  },
  "/magazine/suneung-party/": {
-  "h": "13f1eb487ff1f978",
-  "d": "2026-12-15"
+  "h": "85bc623b2b7ecaac",
+  "d": "2026-12-21"
  },
  "/magazine/vodka-cocktails/": {
-  "h": "b1331e5ab22a7308",
-  "d": "2026-12-15"
+  "h": "894d9590e971e832",
+  "d": "2026-12-21"
  },
  "/magazine/warm-winter-drinks/": {
-  "h": "1c10bbecb18fb43c",
-  "d": "2026-12-15"
+  "h": "37bbbcef5002f368",
+  "d": "2026-12-21"
  },
  "/magazine/winter-seafood-pairing/": {
-  "h": "e752985caf61e3d5",
-  "d": "2026-12-15"
+  "h": "b7ddeddf48fd4e11",
+  "d": "2026-12-21"
  },
  "/magazine/year-end-gift-liquor/": {
-  "h": "b81e8b3db53b7958",
-  "d": "2026-12-15"
+  "h": "28f20cf024329305",
+  "d": "2026-12-21"
  },
  "/magazine/year-end-party/": {
-  "h": "295ff25835a63f75",
-  "d": "2026-12-15"
+  "h": "3b8386e79f7918f7",
+  "d": "2026-12-21"
  },
  "/party/": {
   "h": "2b0d4f825a331fee",
@@ -640,8 +644,8 @@
   "d": "2026-12-11"
  },
  "/spirits/wine/": {
-  "h": "84c4f54edf6d95ba",
-  "d": "2026-12-11"
+  "h": "17d7892023160c2c",
+  "d": "2026-12-21"
  },
  "/spirits/yakju/": {
   "h": "b1b80f4ee6b051df",

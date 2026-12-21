@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jiggerbar.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://jiggerbar.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://jiggerbar.com/tasting/</loc></url>
   <url><loc>https://jiggerbar.com/cocktails/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jiggerbar.com/spirits/</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://jiggerbar.com/food/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jiggerbar.com/food/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://jiggerbar.com/quiz/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://jiggerbar.com/cocktails/martini/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jiggerbar.com/cocktails/negroni/</loc><lastmod>2026-12-05</lastmod></url>
@@ -76,7 +76,7 @@
   <url><loc>https://jiggerbar.com/cocktails/irish-coffee/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jiggerbar.com/cocktails/hot-apple-cider/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jiggerbar.com/spirits/beer/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://jiggerbar.com/spirits/wine/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://jiggerbar.com/spirits/wine/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://jiggerbar.com/spirits/whisky/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://jiggerbar.com/spirits/brandy/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://jiggerbar.com/spirits/gin/</loc><lastmod>2026-12-08</lastmod></url>
@@ -149,20 +149,21 @@
   <url><loc>https://jiggerbar.com/party/anniversary/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://jiggerbar.com/party/family/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://jiggerbar.com/party/brunch/</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/highball-at-home/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/halloween-party/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/mocktail-party/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/beaujolais-nouveau/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/suneung-party/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/year-end-party/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/christmas-cocktails/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/vodka-cocktails/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/how-to-drink-vodka/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/convenience-store-mocktails/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/charcuterie-board-guide/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/winter-seafood-pairing/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/warm-winter-drinks/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/year-end-gift-liquor/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://jiggerbar.com/magazine/home-bar-tools/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/highball-at-home/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/halloween-party/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/mocktail-party/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/beaujolais-nouveau/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/suneung-party/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/year-end-party/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/christmas-cocktails/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/vodka-cocktails/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/how-to-drink-vodka/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/convenience-store-mocktails/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/charcuterie-board-guide/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/winter-seafood-pairing/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/warm-winter-drinks/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/year-end-gift-liquor/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/home-bar-tools/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://jiggerbar.com/magazine/sparkling-wine-guide/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
