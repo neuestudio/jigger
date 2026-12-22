@@ -938,7 +938,7 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
           <li><b>스파클링 와인</b>: 가장 쉬운 선택이에요. 고르는 법과 안전하게 따는 법은 <a href="/magazine/sparkling-wine-guide/">스파클링 와인 가이드</a>에 정리했어요.</li>
           <li><b>${r('french-75')}</b>: 진과 레몬을 미리 섞어 셰이커에 준비해 두면 자정에 스파클링 와인만 부으면 돼요.</li>
           <li><b>${r('kir-royal')}</b>: 잔에 카시스를 미리 넣어 두고 자정에 스파클링 와인을 채워요. 붉은 색이라 사진이 예뻐요.</li>
-          <li><b>무알콜</b>: ${r('cranberry-sparkler')}를 같은 플루트 잔에 담으면 모두가 같은 잔으로 건배해요.</li>
+          <li><b>무알콜</b>: ${r('cranberry-sparkler')}를 같은 플루트 잔에 담으면 모두가 같은 잔으로 건배해요. 술을 안 마시는 손님이 많다면 <a href="/magazine/mocktail-party/">무알콜 칵테일 8가지</a>에서 메뉴를 더 골라 보세요.</li>
         </ul>
         <p class="note">자정 10분 전에 잔을 채워 두면 카운트다운을 놓치지 않아요. 기포가 빠지지 않게 스파클링은 1~2분 전에 부어요.</p>`],
       ['오래 즐기는 메뉴의 조건', `
