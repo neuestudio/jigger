@@ -348,7 +348,7 @@ function cocktailPage(r){
         <a class="cta" href="/#${r.id}">지거바에서 잔 수에 맞춰 계량하기 →</a>
         ${updLine(url)}
       </div>
-    </article>
+    </article>${magsSection(magsLinking(url, r.ko), '이 칵테일이 나오는 매거진')}
     <section class="more">
       <div class="sec-h"><h2>${same.length ? (zero ? '다른 무알콜 칵테일' : `${r.base} 베이스 칵테일 더 보기`) : '다른 칵테일 레시피'}</h2></div>
       <div class="cards">${more.map(x=>card('cocktails', x, `${x.ko} 칵테일`)).join('')}</div>
@@ -579,7 +579,7 @@ function foodPage(f){
         <a class="cta" href="/#${f.id}">지거바에서 재료 체크하며 만들기 →</a>
         ${updLine(url)}
       </div>
-    </article>
+    </article>${magsSection(magsLinking(url, f.ko), '이 안주가 나오는 매거진')}
     ${cocktails.length ? `<section class="more">
       <div class="sec-h"><h2>함께 마시기 좋은 칵테일</h2></div>
       <div class="cards">${cocktails.map(x=>card('cocktails', x, `${x.ko} 칵테일`)).join('')}</div>
@@ -1088,6 +1088,20 @@ function magRow(a){
         <img src="${magImg(a.cover, true)}" alt="" width="640" height="640" loading="lazy" decoding="async">
         <span><span class="eyebrow">${esc(a.eyebrow)}</span><b>${esc(a.h1)}</b><span class="mdesc">${esc(a.desc)}</span><time datetime="${a.date}">${magDate(a.date)}</time></span>
       </a></li>`;
+}
+// 이 레시피 · 안주 페이지로 본문에서 링크한 공개 매거진: 제목에 이름이 있는 글 먼저, 최신순 3편까지
+// (레시피 페이지는 검색 노출이 많아서, 매거진으로 방문자와 링크 점수를 나눠 줘요)
+function magsLinking(href, name){
+  return MAG.filter(a=>a.sections.some(([, h])=>h.includes(`href="${href}"`)))
+    .sort((a, b)=>(b.h1.includes(name) - a.h1.includes(name)) || b.date.localeCompare(a.date)).slice(0, 3);
+}
+function magsSection(mags, heading){
+  // 빈 줄도 남기지 않아요 (매거진이 없는 페이지의 HTML이 바뀌면 업데이트 날짜가 잘못 바뀌어요)
+  return mags.length ? `
+    <section class="more">
+      <div class="sec-h"><h2>${heading}</h2><a class="prog" href="/magazine/">매거진 →</a></div>
+      <ul class="mlist">${mags.map(magRow).join('')}</ul>
+    </section>` : '';
 }
 function magazineIndex(){
   const url = '/magazine/';
