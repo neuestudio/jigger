@@ -898,14 +898,17 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
           <li>${r('white-russian')}: 커피 우유처럼 부드럽게</li>
           <li>${r('grasshopper')}: 민트 초콜릿 아이스크림 같은 초록빛</li>
           <li>${r('b-52')}: 층이 예쁜 작은 한 잔</li>
-        </ul>`],
+        </ul>
+        <p>에스프레소 머신이 없다면 가스레인지에 올리는 모카포트로 진한 커피를 내릴 수 있어요. 에스프레소 마티니, 아이리시 커피, 아포가토에 모두 써요.</p>
+        ${buy('mokapot')}`],
       ['아이와 함께 마시는 디저트 음료', `
         <p>가족 파티라면 케이크와 함께 마실 무알콜 음료를 같은 잔에 담아 주세요.</p>
         <ul class="plist">
           <li>${r('virgin-mulled-wine')}: 슈톨렌, 과일 케이크와 함께</li>
           <li>${r('hot-apple-cider')}: 시나몬 향이 초콜릿 케이크와 잘 맞아요</li>
           <li>${r('cranberry-sparkler')}: 새콤한 기포가 생크림 케이크를 가볍게 해요</li>
-        </ul>`],
+        </ul>
+        ${buy('mulledkit', 'heatmug')}`],
       ['케이크와 함께 내기 좋은 것', `
         <p>케이크만으로 아쉽다면 ${f('burrata-strawberry')}나 ${f('fruit-platter')}처럼 산뜻한 과일 접시를 곁들이세요. 따뜻한 디저트가 좋다면 ${f('affogato')}도 간단해요. 크리스마스 칵테일 전체 메뉴는 <a href="/magazine/christmas-cocktails/">크리스마스 칵테일 추천</a>에 정리했어요.</p>
         ${g(['f', 'burrata-strawberry', '딸기와 부라타'], ['f', 'affogato', '에스프레소와 아이스크림'])}`]

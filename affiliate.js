@@ -37,7 +37,8 @@ window.AFFILIATE = {
     mulledkit:   {name: '뱅쇼 재료 세트',       url: 'https://link.coupang.com/a/jEUaHh2AXA'},
     heatmug:     {name: '내열유리 머그',        url: 'https://link.coupang.com/a/jEUhHnsu9k'},
     martini:     {name: '마티니 잔',            url: 'https://link.coupang.com/a/jEUiUWJt8e'},
-    grenadine:   {name: '그레나딘 시럽',        url: 'https://link.coupang.com/a/jEUlqS2FxI'}
+    grenadine:   {name: '그레나딘 시럽',        url: 'https://link.coupang.com/a/jEUlqS2FxI'},
+    mokapot:     {name: '모카포트',             url: 'https://link.coupang.com/a/jGvBt3h6uO'}
   },
   toolsFor: function (r) {
     var ids = ['jigger'];
