@@ -12,6 +12,7 @@ import vm from 'vm';
 import {fileURLToPath} from 'url';
 import {execFileSync} from 'child_process';
 import magazine from './magazine.mjs';
+import {buildEnglish, PAIRS as EN_PAIRS, EN_URLS} from './en.mjs';
 import {TYPES as T_TYPES, NOTES as T_NOTES, NOTE_PARTS as T_PARTS, LIMITS as T_LIMITS} from '../worker/tasting-config.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -81,6 +82,8 @@ const RECIPES_NEW = byNew(D.RECIPES), FOOD_NEW = [...D.FOOD].sort((a, b)=>b.no -
 const dot = d => d.replace(/-/g, '.');
 // 처음 올린 날 (레시피 페이지 아래 · 구조화 데이터 datePublished)
 const firstPub = url => (published[url] || new Date().toISOString()).slice(0, 10);
+// 영문 페이지(/en/)도 처음 올린 날을 기록해 둬요 (빌드할 때마다 날짜가 바뀌지 않게)
+for (const u of EN_URLS) if (!published[u]) { published[u] = new Date().toISOString(); pubChanged = true; }
 // 페이지 아래 '처음 올린 날 · 업데이트' 줄. 업데이트 날짜는 빌드 마지막에 내용이 바뀐 날로 채워요 (@@MOD@@)
 const updLine = url => `<p class="upd">처음 올린 날 ${dot(firstPub(url))} · 업데이트 <time datetime="@@MODISO@@">@@MOD@@</time></p>`;
 // 홈 화면도 같은 순서를 쓰도록 photos.js에 게시일을 함께 실어 보내요
@@ -154,7 +157,10 @@ ${GA_TAG}
 ${url && !NO_ADS.has(url) ? AD_TAG + '\n' : ''}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${url ? `<link rel="canonical" href="${SITE}${url}">` : '<meta name="robots" content="noindex">'}
-<meta property="og:type" content="article">
+${url && EN_PAIRS[url] ? `<link rel="alternate" hreflang="ko" href="${SITE}${url}">
+<link rel="alternate" hreflang="en" href="${SITE}${EN_PAIRS[url]}">
+<link rel="alternate" hreflang="x-default" href="${SITE}${url}">
+` : ''}<meta property="og:type" content="article">
 <meta property="og:site_name" content="지거바">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="${esc(title)}">
@@ -188,7 +194,7 @@ ${body}
   </main>
   <footer class="foot">
     <span>지거바 · 평범한 오늘을 작은 파티로 · <a href="https://www.instagram.com/jiggerbarlog/" target="_blank" rel="noopener">Instagram @jiggerbarlog</a></span>
-    <span><a href="/about/">소개</a> · <a href="/contact/">문의하기</a> · <a href="/privacy/">개인정보처리방침</a> · 음주는 성인만, 적당히 즐겨요.</span>
+    <span><a href="/about/">소개</a> · <a href="/contact/">문의하기</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="${url && EN_PAIRS[url] || '/en/'}" lang="en" hreflang="en">English</a> · 음주는 성인만, 적당히 즐겨요.</span>
   </footer>
 </div>
 </body>
@@ -1180,7 +1186,10 @@ const pages = [
   aboutPage(), contactPage(), privacyPage(),
   tastingMyPage(),
   partyIndex(), partyPlanPage(), ...D.PARTIES.map(partyPage),
-  magazineIndex(), ...MAG.map(a=>magazinePage(a))
+  magazineIndex(), ...MAG.map(a=>magazinePage(a)),
+  // 영문 페이지 (scripts/en.mjs): 한국 술 · 안주를 영어권 검색에 맞춰 쓴 글
+  ...buildEnglish({esc, ld, SITE, GA_TAG, AD_TAG, FONT, D, PHOTOS, firstPub,
+    hasSm:(dir, id)=>fs.existsSync(path.join(ROOT, 'images', dir, 'sm', id + '.webp'))})
 ];
 /* 수정일: 페이지 내용(<main>)이 바뀐 날을 scripts/modified.json에 기록해요.
    사이트맵 lastmod, 레시피 페이지의 '업데이트' 날짜, 구조화 데이터 dateModified에 써요 */
@@ -1289,6 +1298,7 @@ const links = `<!-- build:links (scripts/build.mjs가 자동으로 만들어요)
     <div><h2><a href="/magazine/">매거진</a></h2><ul>${MAG.map(x=>`<li><a href="/magazine/${x.id}/">${esc(x.h1)}</a></li>`).join('')}</ul></div>
     <div><h2>조주기능사</h2><ul><li><a href="/quiz/">필기 예상문제 ${QUIZ.length}개와 해설</a></li></ul></div>
     <div><h2><a href="/tasting/">테이스팅 노트</a></h2><ul><li><a href="/tasting/">마셔 본 술 평점과 리뷰</a></li><li><a href="/tasting/my/">나의 술 기록장</a></li></ul></div>
+    <div lang="en"><h2><a href="/en/">English</a></h2><ul>${pages.filter(p=>p.url.startsWith('/en/') && p.url !== '/en/').map(p=>`<li><a href="${p.url}">${esc(pick(p.html, /<title>([^<]*)<\/title>/).replace(/ \| Jigger$/, '').split(':')[0])}</a></li>`).join('')}</ul></div>
     <div><h2>지거바</h2><ul><li><a href="/about/">소개</a></li><li><a href="/contact/">문의하기</a></li><li><a href="/privacy/">개인정보처리방침</a></li></ul></div>
   </nav>
   <!-- /build:links -->`;
@@ -1366,5 +1376,6 @@ console.log(`built ${pages.length} pages + sitemap.xml`);
 // 네이버 권장 길이(제목 40자 · 설명 80자) 넘는 페이지 알림
 for (const p of pages) {
   const t = pick(p.html, /<title>([^<]*)<\/title>/), d = pick(p.html, /<meta name="description" content="([^"]*)"/);
+  if (p.url.startsWith('/en/')) { if (t.length > 65 || d.length > 160) console.warn(`⚠ 길이 초과 ${p.url}: 제목 ${t.length}자, 설명 ${d.length}자 (영문 기준 65 · 160)`); continue; }
   if (t.length > TITLE_MAX || d.length > DESC_MAX) console.warn(`⚠ 길이 초과 ${p.url}: 제목 ${t.length}자, 설명 ${d.length}자`);
 }
