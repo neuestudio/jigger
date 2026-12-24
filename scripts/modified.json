@@ -60,8 +60,8 @@
   "d": "2026-12-22"
  },
  "/cocktails/cranberry-sparkler/": {
-  "h": "c36a8c78a88cc668",
-  "d": "2026-12-22"
+  "h": "d9266e9877fa9396",
+  "d": "2026-12-24"
  },
  "/cocktails/cuba-libre/": {
   "h": "287e3a1d17b98cc5",
@@ -84,8 +84,8 @@
   "d": "2026-12-22"
  },
  "/cocktails/french-75/": {
-  "h": "abe582ba8620168f",
-  "d": "2026-12-22"
+  "h": "12763fca6387b5b8",
+  "d": "2026-12-24"
  },
  "/cocktails/fresh-lemon-squash/": {
   "h": "bb738796b963ca6b",
@@ -148,8 +148,8 @@
   "d": "2026-12-05"
  },
  "/cocktails/kir-royal/": {
-  "h": "8e8fe586e5127b04",
-  "d": "2026-12-22"
+  "h": "86e31a5ea0649278",
+  "d": "2026-12-24"
  },
  "/cocktails/kir/": {
   "h": "2cf8aa7af8982c90",
@@ -176,8 +176,8 @@
   "d": "2026-12-05"
  },
  "/cocktails/mimosa/": {
-  "h": "5b412b954fd7f1ce",
-  "d": "2026-12-22"
+  "h": "3059d860a373e697",
+  "d": "2026-12-24"
  },
  "/cocktails/mint-julep/": {
   "h": "2568887f53293c11",
@@ -384,8 +384,8 @@
   "d": "2026-12-03"
  },
  "/food/caprese-wreath/": {
-  "h": "ea26358461c2d673",
-  "d": "2026-12-22"
+  "h": "405511010fe351d1",
+  "d": "2026-12-24"
  },
  "/food/caprese/": {
   "h": "405fc219095a2767",
@@ -396,8 +396,8 @@
   "d": "2026-12-22"
  },
  "/food/charcuterie-board/": {
-  "h": "65d565ca4f16f0ea",
-  "d": "2026-12-22"
+  "h": "1ec282088f1da998",
+  "d": "2026-12-24"
  },
  "/food/cheese/": {
   "h": "a24bf55ab68489e4",
@@ -428,8 +428,8 @@
   "d": "2026-12-03"
  },
  "/food/fishcake-soup/": {
-  "h": "25d2bad21d78d1d2",
-  "d": "2026-12-03"
+  "h": "0e5e253d99db10d5",
+  "d": "2026-12-24"
  },
  "/food/french-fries/": {
   "h": "9e7f1e500ac38b45",
@@ -440,8 +440,8 @@
   "d": "2026-12-22"
  },
  "/food/gambas/": {
-  "h": "d0b3d54f40d39a90",
-  "d": "2026-12-22"
+  "h": "6029671acbec78b1",
+  "d": "2026-12-24"
  },
  "/food/garlic-bread/": {
   "h": "9e4df2318bb4012f",
@@ -468,8 +468,8 @@
   "d": "2026-12-22"
  },
  "/food/millefeuille-nabe/": {
-  "h": "36cf8770844d1e73",
-  "d": "2026-12-03"
+  "h": "a59bc6f9d541b8c3",
+  "d": "2026-12-24"
  },
  "/food/nachos/": {
   "h": "4a336c1d79578083",
@@ -536,84 +536,88 @@
   "d": "2026-12-22"
  },
  "/food/tteokbokki/": {
-  "h": "49e32b8eb9aa950f",
-  "d": "2026-12-22"
+  "h": "6244c5f211cd4e88",
+  "d": "2026-12-24"
  },
  "/food/wings/": {
   "h": "384090efbecf4cc8",
   "d": "2026-12-22"
  },
  "/magazine/": {
-  "h": "4c978d1c98ebc7b4",
-  "d": "2026-12-22"
+  "h": "daad3b38f7374fc3",
+  "d": "2026-12-24"
  },
  "/magazine/beaujolais-nouveau/": {
-  "h": "3ef9caec155c96b6",
-  "d": "2026-12-22"
+  "h": "884d70861a1131b8",
+  "d": "2026-12-24"
  },
  "/magazine/charcuterie-board-guide/": {
-  "h": "6ae51fd1ce843474",
-  "d": "2026-12-22"
+  "h": "f6f2e467fd147b4b",
+  "d": "2026-12-24"
  },
  "/magazine/christmas-cocktails/": {
-  "h": "7f8d40947cbb62b5",
-  "d": "2026-12-22"
+  "h": "40372d07d6557d0f",
+  "d": "2026-12-24"
  },
  "/magazine/christmas-dessert-pairing/": {
-  "h": "c5dfec8ec84767b4",
-  "d": "2026-12-22"
+  "h": "af55cfe53e0d4fb0",
+  "d": "2026-12-24"
  },
  "/magazine/convenience-store-mocktails/": {
-  "h": "b2b4cd576335761e",
-  "d": "2026-12-22"
+  "h": "a6a42460da634d81",
+  "d": "2026-12-24"
  },
  "/magazine/halloween-party/": {
-  "h": "b0dad03eac7b8745",
-  "d": "2026-12-22"
+  "h": "7e966682af7818e4",
+  "d": "2026-12-24"
  },
  "/magazine/highball-at-home/": {
-  "h": "344d1af2267639f9",
-  "d": "2026-12-22"
+  "h": "4b03d29a17a33822",
+  "d": "2026-12-24"
  },
  "/magazine/home-bar-tools/": {
-  "h": "e31aa45340112848",
-  "d": "2026-12-22"
+  "h": "4877ce57c6134abc",
+  "d": "2026-12-24"
  },
  "/magazine/how-to-drink-vodka/": {
-  "h": "23c63a5f4c98af51",
-  "d": "2026-12-22"
+  "h": "35d321587b5c90b3",
+  "d": "2026-12-24"
  },
  "/magazine/mocktail-party/": {
-  "h": "f9061e9ffe5614e8",
-  "d": "2026-12-22"
+  "h": "686e3716e5035310",
+  "d": "2026-12-24"
+ },
+ "/magazine/new-year-countdown/": {
+  "h": "77ffd5ae6b8c9477",
+  "d": "2026-12-24"
  },
  "/magazine/sparkling-wine-guide/": {
-  "h": "c431a198ca23992c",
-  "d": "2026-12-22"
+  "h": "c8238462ddd13624",
+  "d": "2026-12-24"
  },
  "/magazine/suneung-party/": {
-  "h": "d61439b8950a86b1",
-  "d": "2026-12-22"
+  "h": "a53c59d0b0b8fc85",
+  "d": "2026-12-24"
  },
  "/magazine/vodka-cocktails/": {
-  "h": "b728b86d49e700aa",
-  "d": "2026-12-22"
+  "h": "78172d8b6ec3a781",
+  "d": "2026-12-24"
  },
  "/magazine/warm-winter-drinks/": {
-  "h": "30b87b17f3cf7bc5",
-  "d": "2026-12-22"
+  "h": "fe41e269ce6890fc",
+  "d": "2026-12-24"
  },
  "/magazine/winter-seafood-pairing/": {
-  "h": "6ee31aff4f92602c",
-  "d": "2026-12-22"
+  "h": "b3429e2174cedf4e",
+  "d": "2026-12-24"
  },
  "/magazine/year-end-gift-liquor/": {
-  "h": "900d6241c69d56e8",
-  "d": "2026-12-22"
+  "h": "7146db82b1640ac0",
+  "d": "2026-12-24"
  },
  "/magazine/year-end-party/": {
-  "h": "2ed4b9376388fd20",
-  "d": "2026-12-22"
+  "h": "488bc23ce44ac911",
+  "d": "2026-12-24"
  },
  "/party/": {
   "h": "2b0d4f825a331fee",
