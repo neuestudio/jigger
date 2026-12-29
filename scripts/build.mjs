@@ -249,6 +249,11 @@ const SEO = {
     desc:'브랜디 도수는 40–45%. 코냑, 아르마냑, 칼바도스 종류별 도수 비교와 원료 · 제조법, 브랜디로 만드는 칵테일.'},
   '/cocktails/gin-tonic/': {title:'진토닉 도수 12% · 비율 1:2와 레시피 | 지거바',
     desc:'진토닉 도수는 약 12%. 진 50ml와 토닉워터 100ml, 1:2 비율로 얼음 잔에 부어 만드는 진 토닉 레시피.'},
+  // 2026-12-29: 네이버 '마티니 도수' 206회 · '연어 카나페/연어카나페' 367회 노출에 클릭 0. 검색어를 제목 맨 앞으로
+  '/cocktails/martini/': {title:'마티니 도수 28% · 레시피와 조주기능사 실기 표준 | 지거바',
+    desc:'마티니 도수는 약 28%. 진 60ml와 드라이 베르무트 10ml를 스터로 섞는 드라이 마티니 레시피, 조주기능사 표준.'},
+  '/food/salmon/': {title:'연어 카나페 만드는 법 · 훈제연어 와인 안주 | 지거바',
+    desc:'연어 카나페 만드는 법. 훈제연어 100g과 바게트, 크림치즈로 15분이면 완성. 와인 · 보드카 · 진과 어울리는 안주.'},
 };
 function fitTitle(...cands){ return cands.find(t=>t.length <= TITLE_MAX) || cands[cands.length - 1]; }
 function fitDesc(make, list){
@@ -551,8 +556,8 @@ function foodPage(f){
   const pairs = f.pairsWith.map(id=>SPIRIT[id]);
   const pairNames = pairs.map(x=>spiritNames(x)[0]);
   const diff = D.DIFF[f.diff-1];
-  const title = fitTitle(`${f.ko} 만드는 법 · ${pairNames.join('·')} 안주 레시피 | 지거바`, `${f.ko} 만드는 법 · ${pairNames[0]} 안주 레시피 | 지거바`, `${f.ko} 만드는 법 · 안주 레시피 | 지거바`, `${f.ko} 만드는 법 | 지거바`);
-  const desc = fitDesc(mats=>`${f.ko} 만드는 법.${mats ? ` 재료: ${mats}.` : ''} ${f.serves}, ${f.time}, 난이도 ${diff}. ${pairNames.join('·')} 안주.`, f.material);
+  const title = SEO[url]?.title || fitTitle(`${f.ko} 만드는 법 · ${pairNames.join('·')} 안주 레시피 | 지거바`, `${f.ko} 만드는 법 · ${pairNames[0]} 안주 레시피 | 지거바`, `${f.ko} 만드는 법 · 안주 레시피 | 지거바`, `${f.ko} 만드는 법 | 지거바`);
+  const desc = SEO[url]?.desc || fitDesc(mats=>`${f.ko} 만드는 법.${mats ? ` 재료: ${mats}.` : ''} ${f.serves}, ${f.time}, 난이도 ${diff}. ${pairNames.join('·')} 안주.`, f.material);
   const c = crumbs([['지거바','/'], ['안주 레시피','/food/'], [f.ko, url]]);
   const bases = Object.entries(BASE_SPIRIT).filter(([, ids])=>ids.some(id=>f.pairsWith.includes(id))).map(([b])=>b);
   const cocktails = D.RECIPES.filter(r=>bases.includes(r.base)).slice(0, 4);
