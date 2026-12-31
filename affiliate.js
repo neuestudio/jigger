@@ -38,13 +38,56 @@ window.AFFILIATE = {
     heatmug:     {name: '내열유리 머그',        url: 'https://link.coupang.com/a/jEUhHnsu9k'},
     martini:     {name: '마티니 잔',            url: 'https://link.coupang.com/a/jEUiUWJt8e'},
     grenadine:   {name: '그레나딘 시럽',        url: 'https://link.coupang.com/a/jEUlqS2FxI'},
-    mokapot:     {name: '모카포트',             url: 'https://link.coupang.com/a/jGvBt3h6uO'}
+    mokapot:     {name: '모카포트',             url: 'https://link.coupang.com/a/jGvBt3h6uO'},
+    /* 레시피 페이지 '필요한 도구'에 자동으로 붙는 잔 · 재료 · 도구 (toolsFor가 써요). url을 채우면 해당 레시피에 바로 보여요. */
+    coupe:       {name: '쿠프 잔',              url: ''},
+    limejuice:   {name: '라임 주스',            url: ''},
+    lemonjuice:  {name: '레몬즙',               url: ''},
+    syrup:       {name: '심플 시럽',            url: ''},
+    sweetsour:   {name: '스위트 앤 사워 믹스',  url: ''},
+    gingerbeer:  {name: '진저비어',             url: ''},
+    tonic:       {name: '토닉워터',             url: ''},
+    barspoon:    {name: '바 스푼',              url: ''},
+    muddler:     {name: '머들러',               url: ''},
+    blender:     {name: '블렌더',               url: ''},
+    icemold:     {name: '큰 얼음 틀',           url: ''}
   },
+  /* 잔 · 재료 · 기법별로 붙일 shop 키와 한 줄 설명 */
+  glassTools: {
+    martini:  ['martini', '칵테일을 담는 역삼각형 잔이에요'],
+    coupe:    ['coupe', '셰이크 칵테일을 담는 둥근 잔이에요'],
+    rocks:    ['rocks', '얼음과 함께 마시는 낮은 잔이에요'],
+    highball: ['highball', '탄산을 길게 채우는 잔이에요'],
+    collins:  ['highball', '탄산을 길게 채우는 잔이에요'],
+    flute:    ['flute', '기포가 오래가는 가늘고 긴 잔이에요'],
+    hotmug:   ['heatmug', '뜨거운 음료도 안심하고 담아요']
+  },
+  ingTools: [
+    ['라임주스', 'limejuice', '생라임 대신 바로 쓰기 편해요'],
+    ['레몬주스', 'lemonjuice', '생레몬 대신 바로 쓰기 편해요'],
+    ['심플 시럽', 'syrup', '설탕 대신 잘 녹는 단맛을 내요'],
+    ['그레나딘', 'grenadine', '붉은색과 달콤한 맛을 내요'],
+    ['스위트 앤 사워', 'sweetsour', '새콤달콤한 맛을 한 번에 내요'],
+    ['진저비어', 'gingerbeer', '생강 향이 진한 탄산음료예요'],
+    ['토닉워터', 'tonic', '쌉쌀한 탄산음료예요']
+  ],
   toolsFor: function (r) {
     var ids = ['jigger'];
     if (r.method.indexOf('셰이크') >= 0) ids.push('shaker');
     if (r.method.indexOf('스터') >= 0) ids.push('mixingGlass');
-    var items = this.items;
-    return ids.map(function (id) { return items[id]; }).filter(function (x) { return x && x.url; });
+    var items = this.items, shop = this.shop, out = [], seen = {};
+    ids.forEach(function (id) { var x = items[id]; if (x && x.url) out.push(x); });
+    function add(key, desc) {
+      var x = shop[key]; if (!x || !x.url || seen[key]) return;
+      seen[key] = 1; out.push({name: x.name, desc: desc, url: x.url});
+    }
+    if (r.method.indexOf('스터') >= 0 || r.method.indexOf('빌드') >= 0) add('barspoon', '재료를 섞고 층을 쌓을 때 써요');
+    if (r.method.indexOf('블렌드') >= 0) add('blender', '얼음과 함께 곱게 갈아요');
+    var names = r.ing.map(function (i) { return i[0]; }).join(' ');
+    if (names.indexOf('민트') >= 0) add('muddler', '민트 잎을 눌러 향을 내요');
+    var g = this.glassTools[r.glass]; if (g) add(g[0], g[1]);
+    if (r.glass === 'rocks') add('icemold', '천천히 녹는 큰 얼음을 만들어요');
+    this.ingTools.forEach(function (t) { if (names.indexOf(t[0]) >= 0) add(t[1], t[2]); });
+    return out;
   }
 };

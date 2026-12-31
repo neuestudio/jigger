@@ -975,6 +975,357 @@ export default function magazine({R, F, S, P, AFF, esc, img, has}){
     cocktails:['french-75', 'kir-royal', 'cranberry-sparkler', 'mimosa'],
     foods:['millefeuille-nabe', 'charcuterie-board', 'tteokbokki', 'fishcake-soup'],
     memo:''
+  },
+  {
+    id:'new-year-brunch', date:'2026-12-31', updated:'2026-12-31',
+    eyebrow:'New Year Brunch',
+    title:'미모사 만드는 법 · 새해 첫날 브런치 칵테일 | 지거바',
+    h1:'새해 첫날 브런치, 미모사 한 잔으로 시작해요',
+    desc:'미모사 황금비율 1:1과 만드는 순서, 키르 로얄 · 블러디 메리 같은 브런치 칵테일과 무알콜 메뉴, 어울리는 브런치 안주.',
+    lead:'새해 첫날은 늦잠을 자고 느지막이 브런치를 먹기 좋은 날이에요. 전날 밤 남은 스파클링 와인이 있다면 오렌지 주스만 더해 미모사를 만들어 보세요. 미모사 만드는 법부터 브런치에 어울리는 칵테일과 무알콜 메뉴, 함께 차릴 음식까지 정리했어요.',
+    cover:['magazine', 'new-year-brunch-cover'],
+    keywords:['미모사 만드는 법', '미모사 칵테일', '브런치 칵테일', '새해 브런치', '미모사 비율'],
+    sections:[
+      ['미모사, 비율은 1 대 1', `
+        <p>${r('mimosa')}는 스파클링 와인과 오렌지 주스를 <b>1:1</b>로 섞은 칵테일이에요. 플루트 잔 하나에 각각 75ml씩 넣으면 도수 약 ${rec('mimosa').abv}%로 가볍게 마실 수 있어요.</p>
+        <ol class="steps">
+          <li>스파클링 와인과 오렌지 주스를 냉장고에서 차갑게 해 둬요. 얼음은 넣지 않아요.</li>
+          <li>잔을 살짝 기울여 스파클링 와인을 먼저 천천히 부어요.</li>
+          <li>오렌지 주스를 위에 채우면 저을 필요 없이 자연스럽게 섞여요.</li>
+        </ol>
+        ${g(['c', 'mimosa', '스파클링 와인 + 오렌지 주스'])}
+        <ul class="plist">
+          <li><b>오렌지 주스는 과육 없는 착즙 주스</b>: 과육이 많으면 거품이 많이 올라와 넘치기 쉬워요.</li>
+          <li><b>스파클링 와인은 단맛이 적은 브뤼</b>: 오렌지 주스가 달아서 드라이한 와인이 균형이 맞아요. 고르는 법은 <a href="/magazine/sparkling-wine-guide/">스파클링 와인 가이드</a>에 있어요.</li>
+          <li><b>가볍게 마시려면 1:2</b>: 오렌지 주스를 늘리면 도수가 더 낮아져요.</li>
+        </ul>
+        <p>전날 따 둔 스파클링 와인은 스토퍼로 막아 두면 다음 날까지 기포가 꽤 남아 있어요.</p>
+        ${buy('flute', 'stopper')}`],
+      ['브런치에 어울리는 칵테일 3가지 더', `
+        ${g(['c', 'kir-royal', '카시스로 붉은빛'], ['c', 'bloody-mary', '짭짤한 토마토'], ['c', 'aperol-spritz', '쌉쌀한 오렌지빛'])}
+        <table class="ptable"><thead><tr><th>칵테일</th><th>재료</th><th>도수</th></tr></thead><tbody>
+          <tr><th scope="row">${r('kir-royal')}</th><td>${esc(ingLine('kir-royal'))}</td><td>약 ${rec('kir-royal').abv}%</td></tr>
+          <tr><th scope="row">${r('bloody-mary')}</th><td>${esc(ingLine('bloody-mary'))}</td><td>약 ${rec('bloody-mary').abv}%</td></tr>
+          <tr><th scope="row">${r('aperol-spritz')}</th><td>${esc(ingLine('aperol-spritz'))}</td><td>약 ${rec('aperol-spritz').abv}%</td></tr>
+        </tbody></table>
+        <p>남은 스파클링 와인 한 병으로 미모사와 키르 로얄을 번갈아 만들 수 있어요. 짭짤한 맛을 좋아하면 블러디 메리가 달걀 요리와 잘 맞아요.</p>`],
+      ['술 없이 함께 마시는 메뉴', `
+        <p>새해 첫날은 운전할 가족이나 전날 늦게까지 마신 사람도 있어요. 같은 잔에 담으면 모두 함께 건배할 수 있어요.</p>
+        ${g(['c', 'cranberry-sparkler', '플루트 잔 무알콜'], ['c', 'virgin-mary', '술 없는 블러디 메리'], ['c', 'fresh-lemon-squash', '상큼한 레몬'])}
+        <ul class="plist">
+          <li><b>무알콜 미모사</b>: 스파클링 와인 대신 탄산수나 무알콜 스파클링 와인에 오렌지 주스를 1:1로 섞어요.</li>
+          <li><b>${r('virgin-mary')}</b>: 블러디 메리에서 보드카만 뺐어요. 짭짤하고 든든해요.</li>
+          <li><b>${r('cranberry-sparkler')}</b>: 붉은빛이라 미모사 옆에 두면 테이블이 화사해져요.</li>
+        </ul>
+        <p>무알콜 칵테일을 더 고르고 싶다면 <a href="/magazine/mocktail-party/">무알콜 칵테일 8가지</a>를 보세요.</p>`],
+      ['함께 차리는 브런치', `
+        <p>브런치는 달걀 요리, 빵, 과일만 있어도 상이 차요. 미모사의 오렌지 향은 짭짤한 음식, 상큼한 과일과 모두 잘 어울려요.</p>
+        ${g(['f', 'rolled-omelette', '계란말이'], ['f', 'salmon', '연어 카나페'], ['f', 'fruit-platter', '과일 플래터'], ['f', 'burrata-strawberry', '딸기 부라타'])}
+        <p>제철 딸기로 만드는 ${f('burrata-strawberry')}는 스파클링 와인과 특히 잘 맞아요. 준비 순서와 장보기 목록은 ${p('brunch')}에 정리했어요.</p>`]
+    ],
+    cocktails:['mimosa', 'kir-royal', 'bloody-mary', 'aperol-spritz'],
+    foods:['rolled-omelette', 'salmon', 'fruit-platter', 'burrata-strawberry'],
+    memo:''
+  },
+  {
+    id:'rum-cocktails', date:'2027-01-05', updated:'2027-01-05',
+    eyebrow:'Rum Cocktails',
+    title:'럼 칵테일 추천 · 럼 종류와 집에서 만드는 8가지 | 지거바',
+    h1:'럼 한 병으로 만드는 칵테일 8가지',
+    desc:'화이트 · 골드 · 다크 · 스파이스드 럼 고르는 법과 모히토, 다이키리, 피냐 콜라다까지 럼 칵테일 8가지.',
+    lead:'럼은 사탕수수로 만든 술이라 은은한 단맛이 있어요. 그래서 라임, 콜라, 파인애플처럼 새콤하거나 달콤한 재료와 특히 잘 어울려요. 어떤 럼을 사야 하는지부터, 잔에 붓기만 하면 되는 것과 블렌더로 가는 것까지 럼 칵테일 8가지를 골랐어요.',
+    cover:['magazine', 'rum-cocktails-cover'],
+    keywords:['럼 칵테일', '럼 칵테일 추천', '럼 종류', '화이트 럼 칵테일', '다크 럼 칵테일'],
+    sections:[
+      ['먼저, 어떤 럼을 살까요', `
+        <p>럼은 숙성 기간과 색에 따라 크게 네 가지로 나눠요. 칵테일을 처음 만든다면 <b>화이트 럼 한 병</b>이면 충분해요. 이 글의 8가지 중 7가지가 화이트(라이트) 럼으로 만들어요.</p>
+        <table class="ptable"><thead><tr><th>종류</th><th>맛</th><th>잘 맞는 칵테일</th></tr></thead><tbody>
+          <tr><th scope="row">화이트(라이트)</th><td>투명하고 깔끔해요. 다른 재료 맛을 살려 줘요</td><td>${r('mojito')}, ${r('daiquiri')}, ${r('cuba-libre')}</td></tr>
+          <tr><th scope="row">골드</th><td>통에서 숙성해 부드럽고 살짝 달콤해요</td><td>쿠바 리브레, 콜라 · 진저에일과 섞기</td></tr>
+          <tr><th scope="row">다크</th><td>오래 숙성해 캐러멜 · 바닐라 향이 진해요</td><td>${r('dark-n-stormy')}, 스트레이트</td></tr>
+          <tr><th scope="row">스파이스드</th><td>바닐라 · 계피 같은 향을 더했어요</td><td>콜라 · 진저에일과 섞기</td></tr>
+        </tbody></table>
+        <p>럼의 도수와 원료, 만드는 법은 ${s('rum', '럼 도수와 종류')}에 자세히 정리했어요.</p>`],
+      ['잔에 붓기만 하면 되는 3가지', `
+        <p>셰이커가 없어도 괜찮아요. 얼음을 채운 잔에 재료를 차례로 붓고 저어 주면 돼요.</p>
+        ${g(['c', 'mojito', '민트 · 라임'], ['c', 'cuba-libre', '럼 + 콜라'], ['c', 'dark-n-stormy', '다크 럼 + 진저비어'])}
+        <table class="ptable"><thead><tr><th>칵테일</th><th>재료</th><th>도수</th></tr></thead><tbody>
+          <tr><th scope="row">${r('mojito')}</th><td>${esc(ingLine('mojito'))}</td><td>약 ${rec('mojito').abv}%</td></tr>
+          <tr><th scope="row">${r('cuba-libre')}</th><td>${esc(ingLine('cuba-libre'))}</td><td>약 ${rec('cuba-libre').abv}%</td></tr>
+          <tr><th scope="row">${r('dark-n-stormy')}</th><td>${esc(ingLine('dark-n-stormy'))}</td><td>약 ${rec('dark-n-stormy').abv}%</td></tr>
+        </tbody></table>
+        <p class="note">모히토의 민트는 잔 바닥에서 살짝 눌러 향만 내요. 세게 으깨면 쓴맛이 나와요.</p>`],
+      ['셰이커로 만드는 2가지', `
+        <p>럼, 라임, 단맛 세 가지만 있으면 되는 클래식이에요. 재료는 단순하지만 셰이커로 차갑게 흔들어야 맛이 살아요.</p>
+        ${g(['c', 'daiquiri', '새콤달콤 기본'], ['c', 'bacardi', '그레나딘으로 분홍빛'])}
+        <ul class="plist">
+          <li><b>${r('daiquiri')}</b>: 화이트 럼 · 라임주스 · 심플 시럽만으로 만들어요. 럼 칵테일의 기본이라 비율을 익히기 좋아요.</li>
+          <li><b>${r('bacardi')}</b>: 다이키리에 그레나딘 시럽을 조금 넣어 분홍빛을 낸 한 잔이에요. 조주기능사 실기 표준에도 들어 있어요.</li>
+        </ul>
+        ${tool('shaker', 'jigger')}
+        ${buy('grenadine')}`],
+      ['블렌더로 가는 트로피컬 3가지', `
+        <p>얼음과 함께 블렌더에 갈면 슬러시처럼 시원한 한 잔이 돼요. 파인애플 주스가 들어가서 겨울에도 여행 온 기분을 내기 좋아요.</p>
+        ${g(['c', 'pina-colada', '코코넛 · 파인애플'], ['c', 'blue-hawaiian', '파란색 한 잔'], ['c', 'mai-tai', '과일 주스 여러 가지'])}
+        <ul class="plist">
+          <li><b>${r('pina-colada')}</b>: 화이트 럼, 코코넛 크림, 파인애플 주스를 1:1:1로 갈아요. 가장 쉬워요.</li>
+          <li><b>${r('blue-hawaiian')}</b>: 블루 큐라소로 파란색을 내요. 파티 사진이 예쁘게 나와요.</li>
+          <li><b>${r('mai-tai')}</b>: 과일 주스가 세 가지 들어가 맛이 풍성해요. 그레나딘 시럽을 마지막에 조금 넣어요.</li>
+        </ul>
+        <p class="note">블렌더가 없으면 셰이커로 흔들어 얼음 잔에 따라도 돼요. 질감은 가볍지만 맛은 비슷해요.</p>`],
+      ['편의점 재료로 섞어 마시기', `
+        <p>레시피가 번거로우면 럼 1, 음료 3 비율만 기억하세요. 얼음을 가득 채운 잔에 럼을 먼저 붓고 음료를 채워요.</p>
+        <table class="ptable"><thead><tr><th>섞을 음료</th><th>맛</th></tr></thead><tbody>
+          <tr><th scope="row">콜라 + 레몬 · 라임 한 조각</th><td>쿠바 리브레를 간단하게 즐기는 방법이에요</td></tr>
+          <tr><th scope="row">진저에일</th><td>다크 · 스파이스드 럼과 잘 맞아요. 다크 앤 스토미와 비슷해요</td></tr>
+          <tr><th scope="row">파인애플 주스</th><td>달콤한 열대 과일 맛이에요</td></tr>
+          <tr><th scope="row">탄산수 + 라임</th><td>달지 않고 깔끔해요. 식사와 함께 마시기 좋아요</td></tr>
+        </tbody></table>`],
+      ['럼 칵테일과 어울리는 안주', `
+        <p>라임과 열대 과일 맛이 나는 럼 칵테일은 짭짤하고 매콤한 안주, 라틴 음식과 잘 어울려요.</p>
+        ${g(['f', 'nachos', '나초 & 살사'], ['f', 'fish-tacos', '라임 향 타코'], ['f', 'shrimp', '갈릭 버터 새우'])}
+        <p>보드카로 만드는 칵테일은 <a href="/magazine/vodka-cocktails/">보드카 칵테일 8가지</a>에 모았어요.</p>`]
+    ],
+    cocktails:['mojito', 'daiquiri', 'pina-colada', 'dark-n-stormy'],
+    foods:['nachos', 'fish-tacos', 'ceviche', 'shrimp'],
+    memo:''
+  },
+  {
+    id:'how-to-drink-whisky', date:'2027-01-08', updated:'2027-01-08',
+    eyebrow:'How to Drink Whisky',
+    title:'위스키 마시는 법 · 니트 · 온더록 · 하이볼 비율 | 지거바',
+    h1:'위스키 맛있게 마시는 법, 물 몇 방울부터 시작해요',
+    desc:'위스키를 니트, 온더록, 물 타서, 하이볼로 마시는 법과 비율. 잔 고르기, 어울리는 안주, 개봉 후 보관법까지.',
+    lead:'위스키는 도수가 40도가 넘어서 처음엔 독하게 느껴져요. 하지만 마시는 방법을 바꾸면 같은 위스키도 훨씬 부드럽고 향이 풍부해져요. 그대로 마시기부터 얼음, 물, 탄산을 더하는 방법까지 차근차근 정리했어요.',
+    cover:['magazine', 'how-to-drink-whisky-cover'],
+    keywords:['위스키 마시는 법', '위스키 맛있게 먹는 법', '위스키 온더록', '위스키 물 타서', '위스키 하이볼 비율'],
+    sections:[
+      ['마시는 방법 한눈에 보기', `
+        <table class="ptable"><thead><tr><th>방법</th><th>만드는 법</th><th>느낌</th></tr></thead><tbody>
+          <tr><th scope="row">니트(스트레이트)</th><td>상온의 위스키 30ml를 그대로</td><td>향이 가장 또렷해요</td></tr>
+          <tr><th scope="row">물 몇 방울</th><td>니트에 물을 몇 방울 떨어뜨려요</td><td>알코올이 줄고 숨은 향이 올라와요</td></tr>
+          <tr><th scope="row">온더록</th><td>큰 얼음 하나에 위스키 30~45ml</td><td>차갑고 부드러워요. 녹을수록 순해져요</td></tr>
+          <tr><th scope="row">물 타서(미즈와리)</th><td>위스키 1 : 찬물 2~2.5, 얼음</td><td>식사와 함께 마시기 좋아요</td></tr>
+          <tr><th scope="row">하이볼</th><td>위스키 1 : 탄산수 3~4, 얼음</td><td>가볍고 청량해요</td></tr>
+        </tbody></table>
+        <p class="note">위스키 한 잔(30ml)은 알코올 양으로 소주 한 잔 반쯤이에요. 물을 곁에 두고 천천히 마셔요.</p>`],
+      ['니트로 마실 때는 물 몇 방울', `
+        <ol class="steps">
+          <li>입구가 살짝 좁은 잔에 위스키를 20~30ml 따라요. 향이 잔 안에 모여요.</li>
+          <li>바로 마시지 말고 잔을 코 가까이 대고 향을 먼저 맡아요. 너무 깊이 들이마시면 알코올이 코를 찔러요.</li>
+          <li>입에 조금 머금고 혀 전체로 굴린 뒤 넘겨요.</li>
+          <li>독하게 느껴지면 물을 몇 방울 떨어뜨려 다시 마셔 봐요. 향이 훨씬 풍부해져요.</li>
+        </ol>
+        <p>니트로는 위스키를 차갑게 하지 않아요. 차가우면 향이 닫혀서 잘 느껴지지 않아요.</p>`],
+      ['온더록은 얼음이 크게', `
+        <p>작은 얼음 여러 개보다 <b>큰 얼음 하나</b>가 좋아요. 천천히 녹아서 처음엔 진하게, 시간이 지날수록 순하게 마실 수 있어요. 집에서는 실리콘 얼음 틀로 큰 얼음을 만들어 두면 편해요. 얼음이 반쯤 녹을 때쯤이 가장 마시기 좋다는 사람도 많아요.</p>
+        ${g(['c', 'old-fashioned', '온더록 잔 칵테일'], ['c', 'rusty-nail', '위스키 + 드람뷔'])}
+        <p>온더록 잔에 조금 더 맛을 내고 싶다면 ${r('old-fashioned')}나 ${r('rusty-nail')}처럼 위스키에 단맛을 살짝 더한 칵테일도 좋아요.</p>`],
+      ['물이나 탄산과 섞기', `
+        <p>독한 술이 부담스럽다면 섞어 마시는 게 가장 쉬워요. 찬물과 섞는 미즈와리는 위스키 1에 물 2~2.5, 탄산수와 섞는 하이볼은 1에 3~4가 기본이에요. 위스키를 먼저 넣고 잘 저은 뒤 물이나 탄산을 채워요.</p>
+        ${g(['c', 'whisky-highball', '위스키 + 탄산'], ['c', 'whiskey-sour', '레몬 · 단맛'], ['c', 'hot-toddy', '따뜻한 한 잔'])}
+        <p>하이볼을 맛있게 만드는 순서와 편의점 조합은 <a href="/magazine/highball-at-home/">하이볼 만드는 법</a>에 정리했어요. 추운 날에는 따뜻한 물과 꿀, 레몬을 넣은 ${r('hot-toddy')}도 좋아요.</p>`],
+      ['위스키와 어울리는 안주', `
+        <p>위스키는 향이 진해서 안주도 맛이 진한 것과 잘 맞아요. 다만 너무 맵거나 짠 안주는 위스키 향을 가려요.</p>
+        ${g(['f', 'cheese', '숙성 치즈'], ['f', 'chocolate', '다크초콜릿'], ['f', 'nuts', '고소한 견과'])}
+        <ul class="plist">
+          <li><b>스모키한 위스키</b>: ${f('smoked-duck')}, 훈제 치즈처럼 같은 훈연 향이 나는 안주</li>
+          <li><b>달콤한 버번</b>: ${f('chocolate')}, 캐러멜 넛츠처럼 단맛이 있는 안주</li>
+          <li><b>가벼운 블렌디드</b>: ${f('dried-snacks')}, ${f('fruit-platter')}처럼 부담 없는 안주</li>
+        </ul>`],
+      ['잔과 보관', `
+        <p>전용 잔이 없어도 괜찮아요. 니트로 마실 때는 와인 잔처럼 입구가 좁아지는 잔이 향을 잘 모아 주고, 온더록과 하이볼은 평소 쓰는 유리컵으로 충분해요.</p>
+        <p>위스키는 병을 <b>세워서</b> 보관해요. 눕혀 두면 도수 높은 술이 코르크에 닿아 마개가 상할 수 있어요. 햇빛이 들지 않는 서늘한 곳이 좋고, 뚜껑을 연 뒤 남은 양이 적어지면 공기와 닿는 면이 넓어져 향이 조금씩 빠지니 너무 오래 두지 마세요. 위스키 종류별 도수와 차이는 ${s('whisky', '위스키 도수와 종류')}에서 볼 수 있어요.</p>`]
+    ],
+    cocktails:['whisky-highball', 'old-fashioned', 'whiskey-sour', 'hot-toddy'],
+    foods:['cheese', 'chocolate', 'nuts', 'smoked-duck'],
+    memo:''
+  },
+  {
+    id:'gin-cocktails', date:'2027-01-12', updated:'2027-01-12',
+    eyebrow:'Gin Cocktails',
+    title:'진 칵테일 추천 · 진토닉부터 집에서 만드는 8가지 | 지거바',
+    h1:'진 한 병으로 만드는 칵테일 8가지',
+    desc:'진토닉, 톰 콜린스, 김렛, 마티니, 네그로니까지 진 칵테일 8가지를 쉬운 순서로. 토닉워터 비율과 편의점 조합도.',
+    lead:'진은 주니퍼 베리(노간주 열매)와 여러 허브로 향을 낸 술이에요. 상쾌한 솔 향과 시트러스 향 덕분에 레몬, 라임, 탄산과 특히 잘 어울려요. 진토닉 한 잔부터 바에서 마시는 클래식까지, 진 칵테일 8가지를 쉬운 순서로 골랐어요.',
+    cover:['magazine', 'gin-cocktails-cover'],
+    keywords:['진 칵테일', '진 칵테일 추천', '진 칵테일 종류', '진토닉 비율', '진 섞어 마시기'],
+    sections:[
+      ['잔에 붓기만 하면 되는 2가지', `
+        <p>얼음을 채운 잔에 진을 붓고 탄산을 채우기만 하면 돼요. 진을 처음 산 날 바로 만들어 보세요.</p>
+        ${g(['c', 'gin-tonic', '진 + 토닉워터'], ['c', 'tom-collins', '레몬 · 소다'])}
+        <table class="ptable"><thead><tr><th>칵테일</th><th>재료</th><th>도수</th></tr></thead><tbody>
+          <tr><th scope="row">${r('gin-tonic')}</th><td>${esc(ingLine('gin-tonic'))}</td><td>약 ${rec('gin-tonic').abv}%</td></tr>
+          <tr><th scope="row">${r('tom-collins')}</th><td>${esc(ingLine('tom-collins'))}</td><td>약 ${rec('tom-collins').abv}%</td></tr>
+        </tbody></table>
+        <p class="note">진토닉은 진 1, 토닉워터 2가 기본이에요. 라임을 짜 넣고 잔에 떨어뜨리면 향이 훨씬 살아나요.</p>`],
+      ['셰이커로 만드는 4가지', `
+        <p>레몬이나 라임에 단맛을 더해 흔드는 칵테일이에요. 새콤달콤해서 진 향이 낯선 사람도 편하게 마셔요.</p>
+        ${g(['c', 'gimlet', '진 + 라임'], ['c', 'gin-fizz', '레몬 · 소다'], ['c', 'singapore-sling', '체리 브랜디'], ['c', 'french-75', '스파클링 와인'])}
+        <ul class="plist">
+          <li><b>${r('gimlet')}</b>: 진, 라임주스, 시럽 세 가지로 끝나요. 새콤하고 깔끔해요.</li>
+          <li><b>${r('gin-fizz')}</b>: 흔든 뒤 소다수를 채워 가볍게 마셔요. 조주기능사 실기 표준이에요.</li>
+          <li><b>${r('singapore-sling')}</b>: 체리 브랜디로 붉은빛을 내요. 역시 실기 표준이에요.</li>
+          <li><b>${r('french-75')}</b>: 진과 레몬을 흔들어 스파클링 와인을 채워요. 기념일 건배주로 좋아요.</li>
+        </ul>
+        ${tool('shaker', 'jigger')}`],
+      ['진 향을 그대로 즐기는 2가지', `
+        <p>진의 향을 좋아하게 됐다면 도수가 높은 클래식에 도전해 보세요. 재료를 얼음과 저어 차갑게 만들어요.</p>
+        ${g(['c', 'martini', '진 + 드라이 베르무트'], ['c', 'negroni', '쌉쌀한 붉은 한 잔'])}
+        <ul class="plist">
+          <li><b>${r('martini')}</b>: 진 60ml에 드라이 베르무트 10ml. 도수가 약 ${rec('martini').abv}%로 높아서 작은 잔으로 천천히 마셔요.</li>
+          <li><b>${r('negroni')}</b>: 진, 캄파리, 스위트 베르무트를 1:1:1로 넣어요. 쌉쌀한 맛이 식전주로 잘 어울려요.</li>
+        </ul>
+        ${buy('martini')}`],
+      ['편의점 재료로 섞어 마시기', `
+        <p>진 1, 음료 2~3 비율이면 무엇과 섞어도 크게 실패하지 않아요.</p>
+        <table class="ptable"><thead><tr><th>섞을 음료</th><th>맛</th></tr></thead><tbody>
+          <tr><th scope="row">토닉워터 + 라임</th><td>가장 기본인 진토닉이에요</td></tr>
+          <tr><th scope="row">탄산수 + 레몬</th><td>달지 않고 진 향이 또렷해요</td></tr>
+          <tr><th scope="row">자몽 주스 · 자몽 에이드</th><td>쌉쌀한 맛이 진의 허브 향과 잘 맞아요</td></tr>
+          <tr><th scope="row">진저에일</th><td>생강 향이 더해져 따뜻한 느낌이 나요</td></tr>
+        </tbody></table>
+        <p>진의 도수와 종류별 차이는 ${s('gin', '진 도수와 종류')}에 정리했어요. 럼으로 만드는 칵테일은 <a href="/magazine/rum-cocktails/">럼 칵테일 8가지</a>에서 볼 수 있어요.</p>`],
+      ['진 칵테일과 어울리는 안주', `
+        <p>허브 향이 나는 진 칵테일은 짭짤한 해산물, 튀김과 잘 어울려요.</p>
+        ${g(['f', 'salmon', '연어 카나페'], ['f', 'karaage', '가라아게'], ['f', 'olives', '마리네이드 올리브'])}`]
+    ],
+    cocktails:['gin-tonic', 'gimlet', 'martini', 'negroni'],
+    foods:['salmon', 'karaage', 'olives', 'shrimp'],
+    memo:''
+  },
+  {
+    id:'seollal-gift-liquor', date:'2027-01-15', updated:'2027-01-15',
+    eyebrow:'Seollal Gifts',
+    title:'설 선물 술 고르는 법 · 부모님 전통주 · 위스키 | 지거바',
+    h1:'설 선물로 술을 고른다면, 우리 술부터 보세요',
+    desc:'부모님과 어른께 드리는 설 선물 술 고르는 법. 증류식 소주 · 약주 · 과실주 등 전통주와 위스키, 주문 시기와 함께 드릴 것.',
+    lead:'설에는 부모님과 어른께 드릴 선물을 고르게 돼요. 술은 상에 올려 함께 나눌 수 있어서 명절 선물로 잘 어울려요. 어른들 입맛에 맞는 우리 술을 중심으로, 받는 분과 상황에 맞게 고르는 법을 정리했어요.',
+    cover:['magazine', 'seollal-gift-liquor-cover'],
+    keywords:['설 선물 술', '명절 술 선물', '부모님 술 선물', '전통주 선물', '설 선물 추천'],
+    sections:[
+      ['받는 분을 먼저 떠올려요', `
+        <table class="ptable"><thead><tr><th>받는 분</th><th>추천</th><th>이유</th></tr></thead><tbody>
+          <tr><th scope="row">소주를 즐기는 아버지</th><td>증류식 소주</td><td>익숙한 소주와 비슷하지만 향과 맛이 깊어요</td></tr>
+          <tr><th scope="row">술을 가볍게 드시는 어머니</th><td>과실주, 약주 · 청주</td><td>도수가 낮고 향이 부드러워요</td></tr>
+          <tr><th scope="row">가족이 모두 함께</th><td>약주 · 청주, 막걸리</td><td>명절 음식 상에 바로 올리기 좋아요</td></tr>
+          <tr><th scope="row">양주를 좋아하는 분</th><td>위스키</td><td>오래 두고 조금씩 드실 수 있어요</td></tr>
+        </tbody></table>`],
+      ['우리 술 종류 알아 두기', `
+        <ul class="plist">
+          <li><b>증류식 소주</b>: 쌀이나 보리로 빚은 술을 증류해 만들어요. 도수가 높고 향이 진해서 조금씩 음미하며 마셔요. ${s('soju', '소주 종류와 도수')}</li>
+          <li><b>약주 · 청주</b>: 맑게 거른 우리 술이에요. 도수 13~16% 안팎으로 명절 음식과 잘 맞고, 차례주로도 써요. ${s('yakju', '청주 · 약주')}</li>
+          <li><b>과실주</b>: 복분자, 오미자, 사과처럼 과일로 빚어 새콤달콤해요. 술을 많이 안 드시는 분께 좋아요.</li>
+          <li><b>막걸리</b>: 친근하지만 생막걸리는 유통기한이 짧아요. 선물로는 살균 막걸리나 프리미엄 막걸리가 좋아요. ${s('takju', '막걸리 종류')}</li>
+        </ul>`],
+      ['선물 고를 때 볼 것', `
+        <ul class="plist">
+          <li><b>도수</b>: 술을 자주 드시지 않는 분께는 높은 도수보다 15% 안팎이 부담 없어요.</li>
+          <li><b>용량</b>: 큰 병 하나보다 작은 병 두세 가지를 묶은 세트가 여러 맛을 보기 좋아요.</li>
+          <li><b>포장</b>: 명절 선물은 상자와 보자기 포장이 있는 제품이 들고 가기 편해요.</li>
+          <li><b>보관</b>: 생막걸리처럼 냉장이 필요한 술은 바로 드실 수 있는지 미리 확인해요.</li>
+        </ul>
+        <p class="note">우리나라는 술을 온라인으로 팔 수 없지만, 전통주는 예외라서 온라인 주문과 택배 배송이 돼요. 설 연휴 전에는 택배 마감이 빨라지니 1~2주 일찍 주문하세요.</p>`],
+      ['우리 술로 만드는 칵테일도 있어요', `
+        <p>선물 받은 전통주는 그대로 마셔도 좋지만, 칵테일로 만들면 젊은 가족도 함께 즐길 수 있어요. 조주기능사 실기 표준에는 우리 술로 만드는 칵테일이 다섯 가지 들어 있어요.</p>
+        ${g(['c', 'gochang', '복분자주 + 스프라이트'], ['c', 'puppy-love', '안동소주 + 사과'], ['c', 'jindo', '진도 홍주'])}
+        <p>${r('gochang')}는 복분자주에 트리플 섹과 스프라이트를 더해 도수 약 ${rec('gochang').abv}%로 가볍게 마셔요. 인삼주로 만드는 ${r('geumsan')}, 감홍로로 만드는 ${r('healing')}도 레시피 페이지에서 볼 수 있어요.</p>`],
+      ['함께 드리면 좋은 것', `
+        <ul class="plist">
+          <li><b>잔</b>: 전통주용 작은 잔 세트를 함께 드리면 선물이 한층 정성스러워 보여요.</li>
+          <li><b>안주</b>: 육포, 견과처럼 오래 두고 먹을 수 있는 안주를 곁들여요. ${f('dried-snacks')}, ${f('nuts')}</li>
+          <li><b>짧은 카드</b>: 어떤 술인지, 어떻게 마시면 좋은지 한 줄 적어 드리면 더 반가워하세요.</li>
+        </ul>
+        <p>와인, 위스키 선물을 예산별로 고르는 법은 <a href="/magazine/year-end-gift-liquor/">술 선물 고르는 법</a>에서 볼 수 있어요.</p>`]
+    ],
+    cocktails:['gochang', 'puppy-love', 'jindo', 'geumsan'],
+    foods:['beef-jeon', 'suyuk', 'dried-snacks', 'nuts'],
+    memo:''
+  },
+  {
+    id:'korean-cocktails', date:'2027-01-19', updated:'2027-01-19',
+    eyebrow:'Korean Spirits Cocktails',
+    title:'전통주 칵테일 5가지 · 조주기능사 실기 우리술 레시피 | 지거바',
+    h1:'우리 술로 만드는 칵테일 5가지',
+    desc:'금산, 진도, 풋사랑, 힐링, 고창. 조주기능사 실기 표준 전통주 칵테일 5가지의 재료와 만드는 법, 외우는 요령.',
+    lead:'칵테일은 서양 술로만 만드는 게 아니에요. 인삼주, 홍주, 안동소주, 복분자주 같은 우리 술로도 맛있는 칵테일을 만들 수 있어요. 조주기능사 실기 표준에 들어 있는 전통주 칵테일 5가지를 재료와 만드는 법, 외우는 요령까지 정리했어요.',
+    cover:['magazine', 'korean-cocktails-cover'],
+    keywords:['전통주 칵테일', '우리술 칵테일', '조주기능사 실기 전통주', '금산 칵테일', '고창 칵테일'],
+    sections:[
+      ['5가지 한눈에 보기', `
+        ${g(['c', 'geumsan', '금산 인삼주'], ['c', 'jindo', '진도 홍주'], ['c', 'puppy-love', '안동소주'], ['c', 'healing', '감홍로'])}
+        <table class="ptable"><thead><tr><th>칵테일</th><th>재료</th><th>기법</th><th>도수</th></tr></thead><tbody>
+          <tr><th scope="row">${r('geumsan')}</th><td>${esc(ingLine('geumsan'))}</td><td>${rec('geumsan').method}</td><td>약 ${rec('geumsan').abv}%</td></tr>
+          <tr><th scope="row">${r('jindo')}</th><td>${esc(ingLine('jindo'))}</td><td>${rec('jindo').method}</td><td>약 ${rec('jindo').abv}%</td></tr>
+          <tr><th scope="row">${r('puppy-love')}</th><td>${esc(ingLine('puppy-love'))}</td><td>${rec('puppy-love').method}</td><td>약 ${rec('puppy-love').abv}%</td></tr>
+          <tr><th scope="row">${r('healing')}</th><td>${esc(ingLine('healing'))}</td><td>${rec('healing').method}</td><td>약 ${rec('healing').abv}%</td></tr>
+          <tr><th scope="row">${r('gochang')}</th><td>${esc(ingLine('gochang'))}</td><td>${rec('gochang').method}</td><td>약 ${rec('gochang').abv}%</td></tr>
+        </tbody></table>`],
+      ['베이스가 되는 우리 술', `
+        <ul class="plist">
+          <li><b>금산 인삼주</b>: 충남 금산의 인삼으로 빚은 술이에요. 쌉쌀한 인삼 향을 커피 리큐르와 사과 향이 감싸요.</li>
+          <li><b>진도 홍주</b>: 지초라는 식물 뿌리로 붉은색을 낸 전남 진도의 증류주예요. 칵테일도 붉은빛이 나요.</li>
+          <li><b>안동소주</b>: 경북 안동의 증류식 소주예요. 깔끔한 맛에 사과 향 리큐르를 더해 풋사과처럼 상큼해요.</li>
+          <li><b>감홍로</b>: 약재를 넣어 내린 전통 증류주로, 은은한 단맛과 붉은 빛깔이 있어요.</li>
+          <li><b>선운산 복분자주</b>: 전북 고창의 복분자로 빚은 과실주예요. 스프라이트를 더해 가볍게 마셔요.</li>
+        </ul>
+        <p>우리 술의 종류와 도수는 ${s('soju', '소주')}, ${s('yakju', '청주 · 약주')}, ${s('takju', '막걸리')} 페이지에서 볼 수 있어요.</p>`],
+      ['헷갈리지 않게 외우는 요령', `
+        <ul class="plist">
+          <li><b>스터는 고창 하나</b>: 다섯 가지 중 ${r('gochang')}만 스터, 나머지 넷은 모두 셰이크예요.</li>
+          <li><b>잔도 고창만 달라요</b>: 고창은 플루트 잔, 나머지는 칵테일(마티니) 잔이에요.</li>
+          <li><b>애플 퍼커는 금산 · 풋사랑</b>: 사과 맛 리큐르가 들어가는 건 두 가지예요. 풋사랑은 '풋사과'로 기억해요.</li>
+          <li><b>베이스 이름 = 칵테일 이름</b>: 금산 인삼주는 금산, 진도 홍주는 진도, 선운산 복분자주는 고창(선운산이 있는 지역)이에요.</li>
+        </ul>
+        <p class="note">레시피 페이지마다 실기 표준 계량과 잔, 장식을 정리해 두었어요. 필기 시험 준비는 <a href="/quiz/">조주기능사 필기 모의고사</a>에서 할 수 있어요.</p>
+        ${tool('shaker', 'jigger')}`],
+      ['재료 구하기와 집에서 연습하기', `
+        <p>전통주는 온라인으로 주문할 수 있어서 지역 술도 구하기 어렵지 않아요. 다섯 병을 다 사기 부담스럽다면 먼저 연습량이 많은 셰이크 칵테일 하나를 골라, 남은 술은 스트레이트나 탄산수와 섞어 마셔 보세요. 시험 연습이라면 맛보다 계량과 순서, 기법을 정확히 지키는 게 중요해요.</p>`],
+      ['우리 술 칵테일과 어울리는 안주', `
+        <p>우리 술로 만든 칵테일은 한식 안주와도 잘 어울려요.</p>
+        ${g(['f', 'beef-jeon', '육전'], ['f', 'octopus', '문어숙회'], ['f', 'acorn-jelly', '도토리묵무침'])}
+        <p>설 선물로 전통주를 고른다면 <a href="/magazine/seollal-gift-liquor/">설 선물 술 고르는 법</a>도 함께 보세요.</p>`]
+    ],
+    cocktails:['geumsan', 'jindo', 'puppy-love', 'healing', 'gochang'],
+    foods:['beef-jeon', 'octopus', 'acorn-jelly', 'pajeon'],
+    memo:''
+  },
+  {
+    id:'seollal-food-pairing', date:'2027-01-22', updated:'2027-01-22',
+    eyebrow:'Seollal Pairing',
+    title:'설 명절 음식과 어울리는 술 · 전 · 갈비찜 · 수육 | 지거바',
+    h1:'설 명절 상에 어울리는 술, 음식별로 골라요',
+    desc:'전에는 막걸리, 갈비찜엔 레드와인, 수육엔 청주. 설 명절 음식별로 어울리는 술과 남은 술, 아이도 함께 마실 음료.',
+    lead:'설 명절 상에는 기름진 전부터 달콤 짭짤한 갈비찜, 담백한 수육까지 맛이 다른 음식이 한꺼번에 올라와요. 음식마다 어울리는 술이 달라서, 한두 가지만 준비해도 상이 훨씬 즐거워져요. 명절 음식별로 어울리는 술을 정리했어요.',
+    cover:['magazine', 'seollal-food-pairing-cover'],
+    keywords:['명절 음식 술', '설날 술', '전과 어울리는 술', '갈비찜 와인', '차례주'],
+    sections:[
+      ['음식별 어울리는 술', `
+        <table class="ptable"><thead><tr><th>음식</th><th>어울리는 술</th><th>이유</th></tr></thead><tbody>
+          <tr><th scope="row">전 · 부침개</th><td>막걸리, 하이볼</td><td>탄산과 산미가 기름진 맛을 씻어 줘요</td></tr>
+          <tr><th scope="row">갈비찜</th><td>가벼운 레드와인, 청주</td><td>달콤 짭짤한 양념과 과일 향이 잘 맞아요</td></tr>
+          <tr><th scope="row">수육 · 편육</th><td>청주 · 약주, 소주</td><td>담백한 고기 맛을 가리지 않아요</td></tr>
+          <tr><th scope="row">잡채 · 나물</th><td>청주, 가벼운 화이트 와인</td><td>은은한 맛끼리 어울려요</td></tr>
+          <tr><th scope="row">떡국</th><td>청주 · 약주</td><td>새해 아침 한 잔으로 부담 없어요</td></tr>
+        </tbody></table>`],
+      ['전에는 막걸리가 짝꿍이에요', `
+        <p>기름에 지진 전은 막걸리와 가장 잘 어울려요. 막걸리의 산미와 탄산이 입안의 기름기를 정리해 줘요. 막걸리를 안 드시는 분께는 탄산이 있는 하이볼이나 탄산수를 곁들여도 좋아요.</p>
+        ${g(['f', 'beef-jeon', '육전'], ['f', 'potato-pancake', '감자전'], ['f', 'pajeon', '김치파전'])}
+        <p class="note">남은 전은 기름을 두르지 않은 팬에 약불로 데우거나 에어프라이어에 돌리면 바삭함이 돌아와요. 전자레인지는 눅눅해져요.</p>`],
+      ['갈비찜과 수육', `
+        <p>달콤 짭짤한 갈비찜에는 떫은맛이 강하지 않은 가벼운 레드와인이 잘 맞아요. 와인이 낯선 어른들께는 청주를 살짝 차갑게 드려도 좋아요. 담백한 ${f('suyuk')}에는 맑은 청주나 소주처럼 깔끔한 술이 고기 맛을 살려요.</p>
+        ${g(['f', 'suyuk', '수육'], ['f', 'jokbal', '족발 플레이트'], ['f', 'octopus', '문어숙회'])}`],
+      ['차례주와 남은 술', `
+        <p>차례에는 보통 맑은 청주를 올려요. 차례를 지낸 뒤 가족이 나눠 마시는 술을 음복주라고 해요. 남은 청주는 뚜껑을 꼭 닫아 냉장고에 세워 두고 일주일쯤 안에 마시는 게 좋아요. 요리에 넣으면 고기 잡내를 잡아 줘서, 명절 뒤 고기 요리에 쓰기 좋아요.</p>
+        <p>청주와 약주의 차이, 도수는 ${s('yakju', '청주 · 약주')}에 정리했어요. 남은 청주나 복분자주로는 ${r('gochang')} 같은 칵테일도 만들 수 있어요.</p>`],
+      ['아이와 운전하는 가족도 함께', `
+        <p>명절에는 아이들과 운전할 가족도 함께 상에 앉아요. 식혜나 수정과를 차갑게 준비하면 모두가 같은 상에서 건배할 수 있어요. 무알콜 칵테일은 <a href="/magazine/mocktail-party/">무알콜 칵테일 8가지</a>에서 고를 수 있어요.</p>
+        <p class="note">귀성길, 귀경길 운전 전에는 한 잔도 마시지 않아요. 전날 늦게까지 마셨다면 다음 날 아침까지 알코올이 남아 있을 수 있어요.</p>
+        <p>가족 모임 준비물 전체는 ${p('family')}에서 볼 수 있어요.</p>`]
+    ],
+    cocktails:['whisky-highball', 'gochang', 'cranberry-sparkler', 'shirley-temple'],
+    foods:['beef-jeon', 'potato-pancake', 'suyuk', 'pajeon'],
+    memo:''
   }
   ];
 }
